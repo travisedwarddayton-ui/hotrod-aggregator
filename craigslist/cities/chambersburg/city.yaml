@@ -1,0 +1,5 @@
+# chambersburg — Craigslist Pennsylvania. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: chambersburg
+region: us
+state: PA
+cadence_hours: 12

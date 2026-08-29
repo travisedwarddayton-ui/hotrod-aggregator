@@ -1,0 +1,5 @@
+# Albuquerque, NM — Craigslist New Mexico. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: albuquerque
+region: us
+state: NM
+cadence_hours: 12

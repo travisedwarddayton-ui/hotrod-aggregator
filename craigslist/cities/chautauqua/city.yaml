@@ -1,0 +1,5 @@
+# chautauqua — Craigslist New York. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: chautauqua
+region: us
+state: NY
+cadence_hours: 12

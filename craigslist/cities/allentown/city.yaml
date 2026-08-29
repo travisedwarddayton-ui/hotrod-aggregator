@@ -1,0 +1,5 @@
+# Allentown, PA — Craigslist Pennsylvania. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: allentown
+region: us
+state: PA
+cadence_hours: 12

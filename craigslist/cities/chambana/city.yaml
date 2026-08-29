@@ -1,0 +1,5 @@
+# chambana — Craigslist Illinois. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: chambana
+region: us
+state: IL
+cadence_hours: 12

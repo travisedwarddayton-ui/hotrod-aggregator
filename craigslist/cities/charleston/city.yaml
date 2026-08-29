@@ -1,0 +1,5 @@
+# charleston — Craigslist South Carolina. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: charleston
+region: us
+state: SC
+cadence_hours: 12

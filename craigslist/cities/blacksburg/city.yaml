@@ -1,0 +1,5 @@
+# blacksburg — Craigslist Virginia. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: blacksburg
+region: us
+state: VA
+cadence_hours: 12

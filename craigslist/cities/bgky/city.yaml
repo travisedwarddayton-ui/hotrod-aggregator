@@ -1,0 +1,5 @@
+# bgky — Craigslist Kentucky. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bgky
+region: us
+state: KY
+cadence_hours: 12

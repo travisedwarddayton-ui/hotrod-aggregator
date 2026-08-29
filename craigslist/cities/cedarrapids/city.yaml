@@ -1,0 +1,5 @@
+# cedarrapids — Craigslist Iowa. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: cedarrapids
+region: us
+state: IA
+cadence_hours: 12

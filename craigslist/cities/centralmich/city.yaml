@@ -1,0 +1,5 @@
+# centralmich — Craigslist Michigan. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: centralmich
+region: us
+state: MI
+cadence_hours: 12

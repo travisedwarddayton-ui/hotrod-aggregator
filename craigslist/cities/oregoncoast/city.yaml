@@ -1,0 +1,5 @@
+# oregon coast, OR — Craigslist Oregon. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: oregoncoast
+region: west_coast
+state: OR
+cadence_hours: 12

@@ -1,0 +1,5 @@
+# bismarck — Craigslist North Dakota. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bismarck
+region: us
+state: ND
+cadence_hours: 12

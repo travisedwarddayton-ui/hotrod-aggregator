@@ -1,0 +1,5 @@
+# catskills — Craigslist New York. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: catskills
+region: us
+state: NY
+cadence_hours: 12

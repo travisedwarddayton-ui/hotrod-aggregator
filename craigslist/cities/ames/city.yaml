@@ -1,0 +1,5 @@
+# ames — Craigslist Iowa. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: ames
+region: us
+state: IA
+cadence_hours: 12

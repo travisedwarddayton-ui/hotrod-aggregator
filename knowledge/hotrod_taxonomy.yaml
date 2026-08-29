@@ -1,0 +1,3984 @@
+# MASTER 'WHAT IS A HOT ROD' TAXONOMY — the noun layer the agents search for.
+# DATA not logic. Recall-biased: a missed deal costs more than a false positive.
+# Regenerate via build_taxonomy.py (merges data/research/raw_entries.yaml). value_tier s>a>b>c.
+
+version: 2
+updated: '2026-06-23'
+provenance: 'Seed + 6 parallel research agents (GM/Ford/Mopar/independents+prewar/trucks-4x4/imports-customs-lowriders-modern),
+  grounded in Hagerty/Mecum/Barrett-Jackson/BaT/RM/CCCA. Living artifact: refine with Benny''s keyword
+  list.'
+archetypes:
+  traditional_hot_rod:
+    label: Traditional Hot Rod
+    era: pre-1949 American
+    desc: Early American cars modified for speed; the '32 Ford 'Deuce' is the archetype.
+  muscle_car:
+    label: Muscle Car
+    era: 1964-1974
+    desc: Mid-size American 2-doors with big/small-block V8s and factory performance trims.
+  restomod_pro_touring:
+    label: Restomod / Pro-Touring
+    era: classic body + modern drivetrain
+    desc: Classic shell, modern drivetrain/suspension/brakes (LS/LT/Coyote, coilovers). V Rides core.
+  classic_truck:
+    label: Classic Truck
+    era: 1947-1987
+    desc: American/import pickups; one of the hottest restomod growth segments.
+  custom_kustom:
+    label: Custom / Kustom
+    era: 1949-1965
+    desc: Lowered/chopped customs and 'lead sleds'.
+  early_4x4_suv:
+    label: Early 4x4 / SUV
+    era: 1945-1991
+    desc: Collectible early off-roaders (Bronco, Blazer, Scout, FJ40, Wagoneer, Power Wagon).
+  full_classic_prewar:
+    label: Full Classic / Pre-War (CCCA)
+    era: 1925-1948
+    desc: Blue-chip coachbuilt classics (Duesenberg, Cord, Auburn, Packard, Cadillac V16).
+  gasser:
+    label: Gasser / Drag
+    era: 1933-1967
+    desc: Lightweight drag-style hot rods (Willys, Anglia, Henry J, Tri-Five, Topolino).
+  lowrider:
+    label: Lowrider
+    era: 1939-1996
+    desc: Lowrider/bomb platforms (Impala, G-body, Cadillac, Lincoln, Fleetline).
+  collectible_import:
+    label: Collectible Import
+    era: varies
+    desc: High value-holding imports a US dealer shouldn't miss (911, SL, E-Type, 240Z, FJ40).
+  modern_collectible:
+    label: Modern / Future Collectible
+    era: 1979+
+    desc: Tight-window modern collectibles (Fox-body, GNX, Syclone, Viper, Supra, GT-R, Ford GT).
+makes:
+  acura:
+    models:
+    - model: NSX (NA1/NA2)
+      archetypes:
+      - modern_collectible
+      - collectible_import
+      desirable_years:
+      - 1991-2005
+      top_trims:
+      - NSX-T
+      - NSX-R
+      - Zanardi Edition
+      body:
+      - coupe
+      value_tier: a
+      notes: Clean cars six-figures; NA2 6MT higher
+  alfa-romeo:
+    models:
+    - model: GTV (105 Coupe)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1963-1977
+      top_trims:
+      - Giulia Sprint GT
+      - GTV 2000
+      - GTA
+      body:
+      - coupe
+      value_tier: a
+      notes: Bertone coupe; GTA lightweight s-tier
+    - model: Spider (Duetto/105)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1966-1994
+      top_trims:
+      - Duetto
+      - Veloce
+      body:
+      - convertible
+      - roadster
+      value_tier: b
+      notes: Round-tail Duetto (66-69) a-tier
+  amc:
+    models:
+    - model: AMX
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1968-1970
+      top_trims:
+      - 390 Go Package
+      - Hurst S/S AMX
+      body:
+      - coupe
+      - fastback
+      value_tier: a
+      notes: AMC two-seat halo; Hurst S/S AMX s-tier
+    - model: Hornet SC/360
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1971'
+      top_trims:
+      - 360 Go Package
+      - Ram-Air
+      body:
+      - coupe
+      - sedan
+      value_tier: a
+      notes: One-year budget muscle, only 784 built
+    - model: Javelin / Javelin AMX
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1968-1974
+      top_trims:
+      - 390/401 Go Package
+      - Mark Donohue Trans-Am
+      body:
+      - fastback
+      - hardtop
+      - coupe
+      value_tier: a
+      notes: AMC pony car w/ Trans-Am pedigree
+    - model: Rebel Machine
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1970'
+      top_trims:
+      - 390/340hp
+      - A-scheme
+      body:
+      - hardtop
+      - coupe
+      value_tier: a
+      notes: One-year full-size AMC muscle, 2,326 built
+    - model: SC/Rambler
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1969'
+      top_trims:
+      - 390/315hp Hurst
+      - A scheme
+      - B scheme
+      body:
+      - hardtop
+      - coupe
+      value_tier: a
+      notes: One-year Hurst-built compact drag muscle, ~1,512
+    - model: Gremlin
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1970-1978
+      top_trims:
+      - Gremlin X
+      - 304 V8
+      - Levi's
+      body:
+      - coupe
+      value_tier: b
+      notes: Cult quirk-collectible; X/V8/Levi's most wanted
+    - model: Marlin
+      archetypes:
+      - muscle_car
+      - modern_collectible
+      desirable_years:
+      - 1965-1967
+      top_trims:
+      - 327 V8
+      - 343 V8
+      - Custom
+      body:
+      - fastback
+      - coupe
+      value_tier: b
+      notes: Oddball personal fastback; low production
+    - model: Rambler American / Rogue
+      archetypes:
+      - muscle_car
+      - modern_collectible
+      desirable_years:
+      - 1964-1969
+      top_trims:
+      - 290 V8
+      - 343 V8
+      - Rogue
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      - wagon
+      value_tier: c
+      notes: V8 hardtops/convertibles the collectible bodies
+  auburn:
+    models:
+    - model: Speedster 851 / 852
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1935-1936
+      top_trims:
+      - Supercharged Boattail Speedster
+      body:
+      - roadster
+      value_tier: s
+      notes: Art Deco boattail, supercharged straight-8, ~143 built
+  austin-healey:
+    models:
+    - model: '3000'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1959-1967
+      top_trims:
+      - BJ8 MkIII
+      - BT7
+      body:
+      - convertible
+      - roadster
+      value_tier: a
+      notes: Big Healey; MkIII most desirable
+  bantam:
+    models:
+    - model: American Bantam
+      archetypes:
+      - gasser
+      - traditional_hot_rod
+      desirable_years:
+      - 1937-1941
+      top_trims:
+      - roadster
+      - coupe
+      body:
+      - roadster
+      - coupe
+      value_tier: b
+      notes: Bantam roadster = the hot fiberglass altered body
+  bmw:
+    models:
+    - model: E9 (3.0CS)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1968-1975
+      top_trims:
+      - 3.0CS
+      - 3.0CSi
+      - 3.0CSL
+      body:
+      - coupe
+      value_tier: a
+      notes: Karmann coupe; CSL 'Batmobile' s-tier
+    - model: M3 (E30)
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1986-1991
+      top_trims:
+      - Sport Evolution
+      - Evo II
+      body:
+      - coupe
+      - convertible
+      value_tier: a
+      notes: S14 homologation icon; Evo cars s-tier
+    - model: '2002'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1968-1976
+      top_trims:
+      - 2002tii
+      - 2002 Turbo
+      body:
+      - coupe
+      - sedan
+      value_tier: b
+      notes: tii desirable; Turbo very rare
+  buick:
+    models:
+    - model: GSX
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1970-1972
+      top_trims:
+      - GSX Stage 1 455
+      - Saturn Yellow
+      body:
+      - coupe
+      - hardtop
+      value_tier: s
+      notes: Halo Buick muscle; very low production
+    - model: Grand National / GNX
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      desirable_years:
+      - 1984-1987
+      top_trims:
+      - GNX
+      - Grand National
+      - T-Type
+      - Turbo-T
+      body:
+      - coupe
+      value_tier: s
+      notes: '''87 GNX (547 built) is the grail; turbo Regals collectible'
+    - model: Skylark / Gran Sport (GS)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1964-1967
+      - 1968-1972
+      top_trims:
+      - GS 400
+      - GS 455
+      - GSX Stage 1
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: s
+      notes: '''70 GSX Stage 1 455 blue-chip'
+    - model: Riviera
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      desirable_years:
+      - 1963-1965
+      - 1966-1970
+      - 1971-1973
+      top_trims:
+      - Gran Sport
+      - nailhead
+      - boattail
+      - 455 Stage 1
+      body:
+      - coupe
+      - hardtop
+      value_tier: a
+      notes: '''63-''65 first-gen and ''71-''73 boattail most collectible'
+    - model: Roadmaster
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1936-1942
+      - 1946-1953
+      - 1991-1996
+      top_trims:
+      - Skylark '53
+      - Estate Wagon LT1
+      body:
+      - convertible
+      - sedan
+      - wagon
+      - coupe
+      value_tier: b
+      notes: '''53 Skylark high-value; ''91-''96 LT1 wagon modern collectible'
+    - model: Electra 225
+      archetypes:
+      - custom_kustom
+      - lowrider
+      desirable_years:
+      - 1959-1960
+      - 1961-1970
+      top_trims:
+      - convertible
+      - Deuce-and-a-quarter
+      body:
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: c
+      notes: '''59 finned/convertibles; lowrider base'
+    - model: Wildcat
+      archetypes:
+      - custom_kustom
+      - muscle_car
+      desirable_years:
+      - 1962-1964
+      - 1965-1970
+      top_trims:
+      - nailhead 401/425/455
+      - Gran Sport
+      body:
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: c
+      notes: Full-size performance Buick
+  cadillac:
+    models:
+    - model: Eldorado (1953-1966)
+      archetypes:
+      - custom_kustom
+      - full_classic_prewar
+      - lowrider
+      desirable_years:
+      - '1953'
+      - 1954-1956
+      - 1957-1958
+      - '1959'
+      - 1960-1966
+      top_trims:
+      - Biarritz
+      - Seville
+      - Brougham
+      body:
+      - convertible
+      - hardtop
+      - coupe
+      value_tier: s
+      notes: '''53 and ''59 Biarritz (max fins) grails'
+    - model: Eldorado Brougham
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1957-1958
+      - 1959-1960
+      top_trims:
+      - Series 70
+      - Pinin Farina
+      body:
+      - sedan
+      value_tier: s
+      notes: Hand-built; '58 only 304 built
+    - model: Series 75 (V12/V16)
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1930-1937
+      - 1938-1940
+      top_trims:
+      - V16
+      - V12
+      - Fleetwood-bodied
+      body:
+      - convertible
+      - sedan
+      - coupe
+      - roadster
+      value_tier: s
+      notes: Classic-era V16/V12 blue-chip; coachbuilt seven-figure
+    - model: V-16 (Series 452)
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1930-1937
+      top_trims:
+      - 452 roadster
+      - all-weather phaeton
+      body:
+      - roadster
+      - convertible
+      - sedan
+      value_tier: s
+      notes: OHV V16; CCCA Full Classic; Fleetwood open cars $1.1-1.9M
+    - model: Series 60 Special / Fleetwood
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1938-1942
+      - 1946-1958
+      top_trims:
+      - Sixty Special
+      - Fleetwood
+      body:
+      - sedan
+      - coupe
+      value_tier: b
+      notes: Prewar Sixty Special a Full Classic; '50s sled favorite
+    - model: Series 62 / DeVille
+      archetypes:
+      - custom_kustom
+      - lowrider
+      - full_classic_prewar
+      desirable_years:
+      - 1948-1953
+      - 1954-1958
+      - 1959-1964
+      top_trims:
+      - Coupe de Ville
+      - Series 62
+      body:
+      - convertible
+      - hardtop
+      - coupe
+      - sedan
+      value_tier: b
+      notes: '''59 finned cars iconic; convertibles strongest'
+    - model: Eldorado (1967-1978 FWD)
+      archetypes:
+      - custom_kustom
+      - lowrider
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1970
+      - 1971-1978
+      top_trims:
+      - 500ci
+      - convertible
+      - Biarritz
+      body:
+      - coupe
+      - convertible
+      value_tier: c
+      notes: '''76 convertible (last) and big-block coupes desirable'
+  checker:
+    models:
+    - model: Marathon
+      archetypes:
+      - modern_collectible
+      - custom_kustom
+      desirable_years:
+      - 1960-1982
+      top_trims:
+      - Marathon
+      - Taxi
+      - Aerobus
+      body:
+      - sedan
+      - wagon
+      value_tier: b
+      notes: Indestructible NYC icon; rare wagon/Aerobus collectible
+  chevrolet:
+    models:
+    - model: C10 (1967-1972)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1967-1972
+      top_trims:
+      - CST
+      - Cheyenne
+      - Super Cheyenne
+      - Fleetside short-bed
+      body:
+      - pickup
+      value_tier: s
+      notes: Most-coveted C10; short-bed Fleetside the darling
+    - model: Camaro
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - modern_collectible
+      desirable_years:
+      - 1967-1969
+      - 1970-1973
+      - 1982-1992
+      top_trims:
+      - Z/28
+      - SS 396
+      - RS
+      - COPO 427
+      - ZL1 427
+      - Yenko
+      - IROC-Z
+      - 1LE
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: s
+      notes: '''69 ZL1/COPO/Yenko grails; first-gen most coveted'
+    - model: Chevelle / Malibu
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1964-1967
+      - 1968-1972
+      top_trims:
+      - SS 396
+      - SS 454 LS5
+      - SS 454 LS6
+      - Z16
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: s
+      notes: 1970 SS454 LS6 blue-chip
+    - model: Corvette
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - modern_collectible
+      desirable_years:
+      - 1953-1962
+      - 1963-1967
+      - 1968-1982
+      - 1990-1995
+      top_trims:
+      - C1 fuelie
+      - C2 split-window '63
+      - L88
+      - L71 427
+      - ZR1 (C4)
+      - Grand Sport
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: s
+      notes: '''63 split-window and L88 are grails'
+    - model: K5 Blazer
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1969-1972
+      - 1973-1991
+      top_trims:
+      - CST
+      - Cheyenne
+      - removable-top 4x4
+      body:
+      - suv
+      value_tier: s
+      notes: '''69-''72 full-top most prized; Ringbrothers restomod $300k'
+    - model: Bel Air (Tri-Five)
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      - restomod_pro_touring
+      - gasser
+      desirable_years:
+      - 1955-1957
+      top_trims:
+      - Bel Air
+      - Nomad
+      - 2-door hardtop
+      - fuel-injected 283
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      - wagon
+      value_tier: a
+      notes: Tri-Five icon; '57 fuelie and Nomad top money
+    - model: C/K 10 (AD / Task Force)
+      archetypes:
+      - classic_truck
+      - traditional_hot_rod
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1947-1955
+      - 1955-1959
+      top_trims:
+      - '3100'
+      - Cameo Carrier
+      - Apache
+      body:
+      - pickup
+      value_tier: a
+      notes: AD 3100 and Task Force Cameo top-tier; Cameo rare
+    - model: Corvette ZR-1 (C4) / ZR1 (C6)
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1990-1995
+      - 2009-2013
+      top_trims:
+      - ZR-1 LT5
+      - ZR1 LS9
+      body:
+      - coupe
+      - convertible
+      value_tier: a
+      notes: LT5 'King of the Hill' and 638hp C6 ZR1
+    - model: Impala
+      archetypes:
+      - custom_kustom
+      - lowrider
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1958-1964
+      - 1965-1970
+      top_trims:
+      - SS
+      - SS 409
+      - SS 427
+      - Z11
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      value_tier: a
+      notes: '''58-''64 lowrider/custom icon; SS409/Z11 high value'
+    - model: Nomad
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      - traditional_hot_rod
+      desirable_years:
+      - 1955-1957
+      top_trims:
+      - 2-door hardtop wagon
+      body:
+      - wagon
+      value_tier: a
+      notes: Two-door hardtop wagon; Tri-Five halo
+    - model: Nova / Chevy II
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - gasser
+      desirable_years:
+      - 1962-1967
+      - 1968-1974
+      top_trims:
+      - SS
+      - L79 327
+      - COPO 427
+      - Yenko
+      body:
+      - coupe
+      - hardtop
+      - sedan
+      - wagon
+      value_tier: a
+      notes: Yenko/COPO 427 Novas are grails
+    - model: 150 / 210 (Tri-Five)
+      archetypes:
+      - traditional_hot_rod
+      - gasser
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1955-1957
+      top_trims:
+      - 150 Utility
+      - 210 Del Ray
+      - post sedans
+      body:
+      - sedan
+      - hardtop
+      - wagon
+      value_tier: b
+      notes: Light post bodies prized for gassers/hot rods
+    - model: Biscayne
+      archetypes:
+      - muscle_car
+      - traditional_hot_rod
+      - restomod_pro_touring
+      desirable_years:
+      - 1958-1964
+      - 1965-1970
+      top_trims:
+      - '409'
+      - 427 L72
+      - 2-door post
+      body:
+      - sedan
+      - hardtop
+      value_tier: b
+      notes: Stripped lightweight + big-block = sleeper grail
+    - model: C/K Squarebody (1973-1987)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      - early_4x4_suv
+      desirable_years:
+      - 1973-1987
+      top_trims:
+      - Cheyenne
+      - Silverado
+      - Scottsdale
+      - K10 4x4
+      body:
+      - pickup
+      value_tier: b
+      notes: Squarebody demand exploding
+    - model: C10 (1960-1966)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      - traditional_hot_rod
+      desirable_years:
+      - 1960-1966
+      top_trims:
+      - Fleetside
+      - Stepside
+      - Big Window
+      - Custom Cab
+      body:
+      - pickup
+      value_tier: b
+      notes: Stepsides and big-window cabs favored
+    - model: El Camino
+      archetypes:
+      - muscle_car
+      - classic_truck
+      - restomod_pro_touring
+      desirable_years:
+      - 1959-1960
+      - 1964-1967
+      - 1968-1972
+      top_trims:
+      - SS 396
+      - SS 454
+      body:
+      - utility
+      - pickup
+      value_tier: b
+      notes: SS 396/454 most desirable
+    - model: G-body (El Camino/Monte)
+      archetypes:
+      - lowrider
+      - restomod_pro_touring
+      desirable_years:
+      - 1978-1987
+      top_trims:
+      - El Camino
+      - Monte Carlo SS
+      body:
+      - coupe
+      - pickup
+      - utility
+      value_tier: b
+      notes: Core G-body lowrider platform
+    - model: Master / Standard (prewar)
+      archetypes:
+      - traditional_hot_rod
+      - gasser
+      - full_classic_prewar
+      desirable_years:
+      - 1932-1936
+      - 1937-1939
+      top_trims:
+      - 3-window coupe
+      - 5-window coupe
+      - roadster
+      body:
+      - coupe
+      - roadster
+      - sedan
+      value_tier: b
+      notes: '''32-''36 coupes/roadsters core rod/gasser bodies'
+    - model: Monte Carlo
+      archetypes:
+      - muscle_car
+      - lowrider
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1970-1972
+      - 1983-1988
+      top_trims:
+      - SS 454
+      - SS Aerocoupe
+      - SS
+      body:
+      - coupe
+      - hardtop
+      value_tier: b
+      notes: '''70 SS454; ''83-''88 Aerocoupe SS rising'
+    - model: Vega Cosworth
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1975-1976
+      top_trims:
+      - Cosworth Twin-Cam
+      body:
+      - coupe
+      - fastback
+      value_tier: b
+      notes: ~3,500 built; DOHC EFI rarity
+    - model: Caprice
+      archetypes:
+      - custom_kustom
+      - lowrider
+      - restomod_pro_touring
+      desirable_years:
+      - 1966-1970
+      - 1971-1976
+      - 1991-1996
+      top_trims:
+      - Caprice Classic
+      - convertible
+      - Box
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      - wagon
+      value_tier: c
+      notes: Donk/lowrider and cruiser appeal; '91-'96 box favorite
+    - model: Corvair
+      archetypes:
+      - collectible_import
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1960-1964
+      - 1965-1969
+      top_trims:
+      - Monza
+      - Corsa
+      - Corsa Turbo
+      - Spyder Turbo
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: c
+      notes: '''65-''69 Corsa turbo most desirable; cult'
+    - model: Fleetline / Stylemaster
+      archetypes:
+      - custom_kustom
+      - lowrider
+      - traditional_hot_rod
+      desirable_years:
+      - 1941-1948
+      - 1949-1952
+      top_trims:
+      - Fleetline Aerosedan
+      - fastback
+      body:
+      - fastback
+      - sedan
+      - coupe
+      value_tier: c
+      notes: Fastback Aerosedan a kustom/lowrider bomb icon
+    - model: Suburban
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      - custom_kustom
+      desirable_years:
+      - 1947-1955
+      - 1967-1972
+      - 1973-1991
+      top_trims:
+      - Carryall
+      - Silverado
+      - K5 4x4
+      body:
+      - suv
+      - wagon
+      value_tier: c
+      notes: Early Carryall and '67-'72 most collectible
+  chrysler:
+    models:
+    - model: 300 letter series
+      archetypes:
+      - full_classic_prewar
+      - muscle_car
+      desirable_years:
+      - 1955-1961
+      - 1962-1965
+      top_trims:
+      - C-300
+      - 300B
+      - 300C
+      - 300F
+      - 300G
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: '''Banker''s hot rod''; early convertibles $175k-$300k+'
+    - model: Town & Country (woodie)
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1941-1950
+      top_trims:
+      - Town & Country
+      body:
+      - convertible
+      - wagon
+      - sedan
+      value_tier: b
+      notes: Wood-bodied luxury; convertibles most valuable
+    - model: 300C / SRT8 (modern)
+      archetypes:
+      - modern_collectible
+      - custom_kustom
+      - lowrider
+      desirable_years:
+      - 2005-2014
+      top_trims:
+      - 300C Hemi
+      - SRT8
+      body:
+      - sedan
+      value_tier: c
+      notes: Major donk/lowrider/custom canvas; SRT8 the performance pick
+  cord:
+    models:
+    - model: 810 / 812
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1936-1937
+      top_trims:
+      - 812 Supercharged
+      - Sportsman cabriolet
+      body:
+      - convertible
+      - coupe
+      - sedan
+      value_tier: s
+      notes: Buehrig coffin-nose, FWD, hidden headlamps; Full Classic
+    - model: L-29
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1929-1932
+      top_trims:
+      - cabriolet
+      - phaeton
+      - brougham
+      body:
+      - convertible
+      - sedan
+      value_tier: a
+      notes: First successful American FWD; CCCA Full Classic
+  crosley:
+    models:
+    - model: Hotshot / Super Sports
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1949-1952
+      top_trims:
+      - Hotshot
+      - Super Sports
+      body:
+      - roadster
+      value_tier: a
+      notes: Tiny micro sports car preceding the British roadster wave
+  datsun:
+    models:
+    - model: 240Z / 260Z / 280Z (S30)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1969-1978
+      top_trims:
+      - 240Z
+      - Series 1
+      - 280Z
+      body:
+      - coupe
+      - fastback
+      value_tier: a
+      notes: 240Z (70-73) grail; early Series 1 s-tier
+    - model: '510'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1968-1973
+      top_trims:
+      - 2-door SSS
+      body:
+      - coupe
+      - sedan
+      - wagon
+      value_tier: b
+      notes: BMW 2002 rival; 2-door most desirable
+  desoto:
+    models:
+    - model: Adventurer
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1956-1959
+      top_trims:
+      - Adventurer
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: DeSoto hi-po halo; ~479 convertibles; '58 fuelie top-tier
+    - model: Firedome / Fireflite
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1955-1959
+      top_trims:
+      - Fireflite
+      - Firedome Sportsman
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: c
+      notes: Forward Look hemi-era DeSotos
+  dodge:
+    models:
+    - model: Challenger
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1970-1974
+      top_trims:
+      - R/T
+      - R/T SE
+      - T/A
+      - Hemi R/T
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: s
+      notes: E-body; 1970 Hemi R/T convertible top-tier; T/A sought
+    - model: Charger Daytona
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1969'
+      top_trims:
+      - Hemi Daytona
+      - 440 Daytona
+      body:
+      - coupe
+      - hardtop
+      value_tier: s
+      notes: Winged aero car, 503 built, 70 with Hemi; multi-million
+    - model: Power Wagon (vintage)
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1945-1968
+      top_trims:
+      - WDX
+      - WM300
+      - Town Wagon
+      body:
+      - pickup
+      - utility
+      - suv
+      value_tier: s
+      notes: Military-derived flatfender 4x4; restored top sales grail
+    - model: Challenger SRT Hellcat / Demon
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      desirable_years:
+      - '2015'
+      - '2018'
+      - '2023'
+      top_trims:
+      - Hellcat
+      - Redeye
+      - Demon
+      - Demon 170
+      body:
+      - coupe
+      value_tier: a
+      notes: Demon/Demon 170 instant collectibles; verify mileage
+    - model: Charger
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1966-1967
+      - 1968-1970
+      top_trims:
+      - R/T
+      - Charger 500
+      - Hemi R/T
+      body:
+      - coupe
+      - fastback
+      - hardtop
+      value_tier: a
+      notes: '''68-70 coke-bottle icon (General Lee); Hemi R/T approaches $250k'
+    - model: Coronet R/T
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1967-1970
+      top_trims:
+      - Hemi R/T
+      - 440 Magnum
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: Convertibles and 426 Hemi rare/valuable
+    - model: Super Bee
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1968-1971
+      top_trims:
+      - Hemi
+      - 440 Six Pack
+      - A12
+      body:
+      - coupe
+      - hardtop
+      value_tier: a
+      notes: '''69 A12 440 Six Pack and Hemi most valuable'
+    - model: Viper
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1992-2002
+      - 2003-2010
+      - 2013-2017
+      top_trims:
+      - RT/10
+      - GTS
+      - ACR
+      - Final Edition
+      body:
+      - coupe
+      - convertible
+      - roadster
+      value_tier: a
+      notes: Gen 1 and GTS most collectible; ACR/Final Edition premium
+    - model: A100
+      archetypes:
+      - classic_truck
+      - custom_kustom
+      - gasser
+      desirable_years:
+      - 1964-1970
+      top_trims:
+      - A100 pickup
+      - A108
+      body:
+      - pickup
+      - utility
+      value_tier: b
+      notes: Forward-control cabover; 'Little Red Wagon' fame
+    - model: Coronet
+      archetypes:
+      - muscle_car
+      - gasser
+      - custom_kustom
+      desirable_years:
+      - 1962-1964
+      - 1965-1970
+      top_trims:
+      - '500'
+      - Max Wedge
+      - Hemi Super Stock
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      - sedan
+      - wagon
+      value_tier: b
+      notes: '''62-64 Max Wedge/Hemi S/S lightweights grail-rare'
+    - model: Dart
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1976
+      top_trims:
+      - GTS
+      - GSS Hemi
+      - Swinger 340
+      body:
+      - coupe
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: '''68 Hurst Hemi GSS grail-rare; Swinger 340 affordable'
+    - model: Demon 340
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1971-1972
+      top_trims:
+      - Demon 340
+      body:
+      - coupe
+      - fastback
+      value_tier: b
+      notes: A-body Duster twin; devil decal collectibility
+    - model: Lil Red Express
+      archetypes:
+      - classic_truck
+      - muscle_car
+      desirable_years:
+      - 1978-1979
+      top_trims:
+      - Lil Red Express
+      body:
+      - pickup
+      value_tier: b
+      notes: Adult Toys 360 muscle truck; 1978 worth more
+    - model: Polara
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      desirable_years:
+      - 1960-1964
+      - 1965-1968
+      top_trims:
+      - Polara 500
+      - Max Wedge
+      - 426 Hemi
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: '''62-64 Max Wedge/Ramcharger lightweights top-tier'
+    - model: D-series / Sweptline
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1961-1971
+      - 1972-1980
+      top_trims:
+      - Custom Sports Special
+      - Adventurer
+      body:
+      - pickup
+      - utility
+      value_tier: c
+      notes: Sweptline styling collectible; CSS 426 prized
+    - model: Magnum SRT8
+      archetypes:
+      - modern_collectible
+      - custom_kustom
+      desirable_years:
+      - 2006-2008
+      top_trims:
+      - SRT8
+      body:
+      - wagon
+      value_tier: c
+      notes: Hemi muscle wagon; cult following
+    - model: Ramcharger
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1974-1980
+      - 1981-1993
+      top_trims:
+      - Macho
+      - SE
+      - removable top
+      body:
+      - suv
+      - utility
+      value_tier: c
+      notes: First-gen removable-top and Macho most collectible
+  duesenberg:
+    models:
+    - model: Model J / SJ
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1928-1937
+      top_trims:
+      - SJ supercharged
+      - dual-cowl phaeton
+      - Murphy convertible coupe
+      body:
+      - roadster
+      - convertible
+      - sedan
+      - coupe
+      value_tier: s
+      notes: The American grail; CCCA Full Classic; $1M+ routine
+  edsel:
+    models:
+    - model: Citation / Corsair / Pacer
+      archetypes:
+      - custom_kustom
+      desirable_years:
+      - '1958'
+      - 1959-1960
+      top_trims:
+      - Citation Convertible
+      - Corsair
+      - Pacer Convertible
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      - wagon
+      value_tier: b
+      notes: '''58 Citation convertible the prize; ''60 rarest'
+  ferrari:
+    models:
+    - model: Vintage/Classic (250/275/Daytona/Dino/308)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1953-1989
+      top_trims:
+      - 250 GT
+      - 275 GTB
+      - 365 Daytona
+      - Dino 246
+      - 308 GTB
+      body:
+      - coupe
+      - convertible
+      - roadster
+      value_tier: s
+      notes: Exotic; 250-series 7-8 figures, 308/Dino attainable
+  fiat:
+    models:
+    - model: Topolino 500
+      archetypes:
+      - gasser
+      - traditional_hot_rod
+      desirable_years:
+      - 1936-1955
+      top_trims:
+      - fuel altered builds
+      body:
+      - coupe
+      - convertible
+      value_tier: b
+      notes: THE altered/fuel-altered icon; fiberglass repros common
+  ford:
+    models:
+    - model: Bronco (first-gen)
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1966-1977
+      top_trims:
+      - Wagon
+      - Sport
+      - Roadster
+      - Half-Cab
+      - 302 V8
+      body:
+      - suv
+      - utility
+      value_tier: s
+      notes: Definitive grail 4x4; ICON/Velocity restomods $200k+
+    - model: GT
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 2005-2006
+      - 2017-2022
+      top_trims:
+      - Heritage Edition
+      - Liquid Carbon
+      body:
+      - coupe
+      value_tier: s
+      notes: GT40 homage supercar; two distinct gens
+    - model: GT40
+      archetypes:
+      - muscle_car
+      - collectible_import
+      desirable_years:
+      - 1964-1969
+      top_trims:
+      - Mk I
+      - Mk II
+      - Mk IV
+      body:
+      - coupe
+      - roadster
+      value_tier: s
+      notes: Le Mans legend; multi-million-dollar pinnacle
+    - model: Mustang Boss 302
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1969-1970
+      top_trims:
+      - Boss 302
+      body:
+      - fastback
+      value_tier: s
+      notes: Trans-Am homologation; ~8,600 built
+    - model: Mustang Boss 429
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1969-1970
+      top_trims:
+      - Boss 429
+      body:
+      - fastback
+      value_tier: s
+      notes: NASCAR semi-hemi homologation; ~1,356 built; top grail
+    - model: Shelby GT350 (1965-1966)
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1965-1966
+      top_trims:
+      - GT350
+      - GT350R
+      - GT350H
+      body:
+      - fastback
+      value_tier: s
+      notes: Carroll Shelby Mustang; R-models blue-chip
+    - model: Shelby GT500 / GT500KR
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1967-1970
+      top_trims:
+      - GT500
+      - GT500KR
+      - Super Snake
+      body:
+      - fastback
+      - convertible
+      value_tier: s
+      notes: Big-block Shelby; '67 Super Snake/KR top grails
+    - model: Torino Talladega
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1969'
+      top_trims:
+      - 428 Cobra Jet
+      body:
+      - fastback
+      value_tier: s
+      notes: One-year NASCAR aero homologation; ~754 built
+    - model: 1932 Ford (Deuce)
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      - gasser
+      - restomod_pro_touring
+      desirable_years:
+      - '1932'
+      top_trims:
+      - 3-Window Coupe
+      - 5-Window Coupe
+      - Roadster
+      - Model 18
+      body:
+      - coupe
+      - roadster
+      - sedan
+      - pickup
+      value_tier: a
+      notes: THE quintessential hot rod; first flathead V8 year; 3-window grail
+    - model: 1933-1934 Ford
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1933-1934
+      top_trims:
+      - Coupe
+      - Roadster
+      - Cabriolet
+      body:
+      - coupe
+      - roadster
+      - sedan
+      value_tier: a
+      notes: Sleeker than the Deuce; high-end traditional rod
+    - model: 1940-1941 Ford
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1940-1941
+      top_trims:
+      - Deluxe Coupe
+      - Convertible
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: a
+      notes: The '40 Ford coupe is an icon; Deluxe coupe the prize
+    - model: F-100 (1953-1956)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1953-1956
+      top_trims:
+      - Big Window
+      - V8
+      - Custom Cab
+      body:
+      - pickup
+      value_tier: a
+      notes: Most coveted classic F-100; '56 Big Window can top $100k
+    - model: Fairlane / GT (1966-1969)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1966-1969
+      top_trims:
+      - GT/GTA
+      - 427 R-Code
+      - 428 Cobra Jet
+      body:
+      - hardtop
+      - convertible
+      - fastback
+      value_tier: a
+      notes: '''66 427 R-Code rarest Ford muscle'
+    - model: Galaxie (1960-1964)
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      desirable_years:
+      - 1960-1964
+      top_trims:
+      - 500XL
+      - R-Code 427
+      - Lightweight
+      body:
+      - hardtop
+      - convertible
+      - fastback
+      value_tier: a
+      notes: 427 R-Code and '63.5 fastback Lightweight grails
+    - model: Mustang (1964-1966)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1964-1966
+      top_trims:
+      - GT
+      - K-Code 289 HiPo
+      - Fastback
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: a
+      notes: K-Code Hi-Po fastback the prize; huge restomod base
+    - model: Mustang (1967-1968)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1968
+      top_trims:
+      - GT/GTA
+      - 390 GT
+      - 428 Cobra Jet
+      - S-Code
+      body:
+      - fastback
+      - coupe
+      - convertible
+      value_tier: a
+      notes: '''Bullitt'' fastback; ''68 428 CJ sought'
+    - model: Mustang Boss 351 / Mach 1 (1971-1973)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1971-1973
+      top_trims:
+      - Boss 351
+      - Mach 1
+      - 351 CJ
+      - 429 CJ
+      body:
+      - fastback
+      - convertible
+      value_tier: a
+      notes: Boss 351 the standout big-body first-gen
+    - model: Mustang Mach 1
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1969-1970
+      top_trims:
+      - 428 Cobra Jet
+      - 428 Super Cobra Jet
+      - '351'
+      body:
+      - fastback
+      value_tier: a
+      notes: SportsRoof; CJ/Shaker cars most desirable
+    - model: Mustang SVT Cobra / Cobra R (SN95)
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      desirable_years:
+      - 1993-2004
+      top_trims:
+      - SVT Cobra
+      - Cobra R
+      - Terminator
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: a
+      notes: Cobra R and '03-04 Terminator the grails
+    - model: Thunderbird (1955-1957)
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      desirable_years:
+      - 1955-1957
+      top_trims:
+      - 312 V8
+      - Convertible
+      body:
+      - convertible
+      - roadster
+      value_tier: a
+      notes: Two-seat 'Baby Bird'; most valuable T-Bird gen
+    - model: Torino / Cobra
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1968-1971
+      top_trims:
+      - GT
+      - Cobra
+      - 428 Cobra Jet
+      - 429 SCJ
+      - Talladega
+      body:
+      - fastback
+      - hardtop
+      - convertible
+      value_tier: a
+      notes: SportsRoof fastback prized; CJ/SCJ targets
+    - model: 1935-1936 Ford
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1935-1936
+      top_trims:
+      - Coupe
+      - Roadster
+      - Phaeton
+      body:
+      - coupe
+      - roadster
+      - sedan
+      value_tier: b
+      notes: Popular street rod/custom base
+    - model: 1937-1939 Ford
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1937-1939
+      top_trims:
+      - Coupe
+      - Convertible
+      - Deluxe
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: b
+      notes: Teardrop styling; '37 and '39 Deluxe popular
+    - model: 1946-1948 Ford
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1946-1948
+      top_trims:
+      - Super Deluxe
+      - Sportsman
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: b
+      notes: Final fat-fender flathead Fords
+    - model: Anglia
+      archetypes:
+      - gasser
+      desirable_years:
+      - 1939-1948
+      - 1959-1967
+      top_trims:
+      - 105E
+      - sidevalve
+      body:
+      - sedan
+      - coupe
+      value_tier: b
+      notes: Quintessential small gasser
+    - model: F-1
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1948-1952
+      top_trims:
+      - Flathead V8
+      body:
+      - pickup
+      value_tier: b
+      notes: First-gen Bonus-Built; iconic early postwar pickup
+    - model: F-100 (1957-1966)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      desirable_years:
+      - 1957-1960
+      - 1961-1966
+      top_trims:
+      - Styleside
+      - Unibody
+      - 352 V8
+      body:
+      - pickup
+      value_tier: b
+      notes: First flush-side Styleside; '61-63 unibody rare
+    - model: F-100 Bumpside (1967-1972)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1972
+      top_trims:
+      - Ranger
+      - Sport Custom
+      - 390 V8
+      body:
+      - pickup
+      value_tier: b
+      notes: Fastest-appreciating vintage F-Series
+    - model: Fairlane / Crown Victoria (Tri-Five)
+      archetypes:
+      - custom_kustom
+      - traditional_hot_rod
+      - restomod_pro_touring
+      desirable_years:
+      - 1955-1956
+      top_trims:
+      - Crown Victoria Skyliner
+      - Sunliner
+      - Fairlane 500
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      value_tier: b
+      notes: Crown Vic glass-top icon; Sunliner ragtop strong
+    - model: Fairlane 500 / Skyliner (1957-1959)
+      archetypes:
+      - custom_kustom
+      desirable_years:
+      - 1957-1959
+      top_trims:
+      - Skyliner retractable
+      - Sunliner
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      value_tier: b
+      notes: Retractable-hardtop Skyliner
+    - model: Falcon / Sprint
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - gasser
+      desirable_years:
+      - 1960-1963
+      - 1963-1965
+      top_trims:
+      - Sprint
+      - Futura
+      - 289 Sprint
+      body:
+      - hardtop
+      - convertible
+      - coupe
+      - wagon
+      value_tier: b
+      notes: V8 Sprint is the Mustang's compact ancestor
+    - model: Galaxie (1965-1968)
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      desirable_years:
+      - 1965-1968
+      top_trims:
+      - 7-Litre
+      - 500XL
+      - '428'
+      - '427'
+      body:
+      - hardtop
+      - convertible
+      - fastback
+      value_tier: b
+      notes: 7-Litre 428 and big-block XL fastbacks
+    - model: Model A
+      archetypes:
+      - traditional_hot_rod
+      - gasser
+      - custom_kustom
+      desirable_years:
+      - 1928-1931
+      top_trims:
+      - roadster
+      - coupe
+      - Tudor
+      body:
+      - coupe
+      - roadster
+      - sedan
+      value_tier: b
+      notes: Classic flathead rod base (A-bone)
+    - model: Model B
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1932-1934
+      top_trims:
+      - coupe
+      - roadster
+      body:
+      - coupe
+      - roadster
+      - sedan
+      value_tier: b
+      notes: 4-cyl sibling of the V8 '18'
+    - model: Model T (T-bucket)
+      archetypes:
+      - traditional_hot_rod
+      - gasser
+      desirable_years:
+      - 1909-1927
+      top_trims:
+      - T-bucket roadster
+      body:
+      - roadster
+      - coupe
+      value_tier: b
+      notes: Foundational T-bucket platform; value in the build
+    - model: Mustang (Fox-body)
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1979-1993
+      top_trims:
+      - 5.0 GT
+      - LX 5.0
+      - SVO
+      - Saleen
+      - 1993 Cobra
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: b
+      notes: Genuine collector now; SVO/Saleen/'93 Cobra lead
+    - model: Mustang (S197 Boss/GT500)
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      desirable_years:
+      - 2005-2014
+      top_trims:
+      - Bullitt
+      - Boss 302
+      - GT500
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: b
+      notes: Boss 302 Laguna Seca and GT500 collectible
+    - model: Ranchero
+      archetypes:
+      - classic_truck
+      - muscle_car
+      - custom_kustom
+      desirable_years:
+      - 1957-1979
+      top_trims:
+      - GT
+      - '500'
+      - Squire
+      - 429 CJ
+      body:
+      - utility
+      - pickup
+      value_tier: b
+      notes: '''57-59 full-size and ''68-71 GT big-blocks most desirable'
+    - model: SVT F-150 Lightning
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1993-1995
+      - 1999-2004
+      top_trims:
+      - SVT Lightning
+      body:
+      - pickup
+      value_tier: b
+      notes: Gen2 supercharged 5.4L the definitive sport-truck
+    - model: Shoebox (1949-1951)
+      archetypes:
+      - custom_kustom
+      - traditional_hot_rod
+      desirable_years:
+      - 1949-1951
+      top_trims:
+      - Custom
+      - Crestliner
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: b
+      notes: Cornerstone kustom/lead-sled platform
+    - model: Thunderbird (1958-1963)
+      archetypes:
+      - custom_kustom
+      desirable_years:
+      - 1958-1963
+      top_trims:
+      - Sports Roadster
+      - M-Code 390
+      body:
+      - convertible
+      - hardtop
+      - coupe
+      value_tier: b
+      notes: Square Bird & Bullet Bird; Sports Roadster the prize
+    - model: Bronco (1978-1996)
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1978-1979
+      - 1980-1996
+      top_trims:
+      - XLT
+      - Eddie Bauer
+      - Nite
+      body:
+      - suv
+      value_tier: c
+      notes: Full-size '78-79 and OJ-era '92-96 rising
+    - model: F-100 Dentside (1973-1979)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      desirable_years:
+      - 1973-1979
+      top_trims:
+      - Ranger XLT
+      - 460 V8
+      body:
+      - pickup
+      value_tier: c
+      notes: Best value entry; short-bed Rangers climbing
+    - model: Gran Torino (1972-1976)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1972-1976
+      top_trims:
+      - Gran Torino Sport
+      - 351 CJ
+      body:
+      - fastback
+      - hardtop
+      value_tier: c
+      notes: Starsky-&-Hutch appeal
+  gmc:
+    models:
+    - model: 1500 (1967-1972)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1967-1972
+      top_trims:
+      - Super Custom
+      - Sierra
+      - K1500 4x4
+      body:
+      - pickup
+      value_tier: a
+      notes: GMC version of the most-coveted C10 gen
+    - model: Syclone
+      archetypes:
+      - modern_collectible
+      - muscle_car
+      desirable_years:
+      - '1991'
+      top_trims:
+      - Turbo 4.3 AWD
+      body:
+      - pickup
+      value_tier: a
+      notes: ~2,995 built; out-ran a Ferrari
+    - model: Typhoon
+      archetypes:
+      - modern_collectible
+      - early_4x4_suv
+      desirable_years:
+      - 1992-1993
+      top_trims:
+      - Turbo 4.3 AWD
+      body:
+      - suv
+      value_tier: a
+      notes: ~4,700 built; first performance SUV
+    - model: 100 / 150 (AD / Task Force)
+      archetypes:
+      - classic_truck
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1947-1955
+      - 1955-1959
+      top_trims:
+      - '100'
+      - V8 '55+
+      body:
+      - pickup
+      value_tier: b
+      notes: GMC twin of AD/Task Force Chevy
+    - model: Jimmy (Full-size K5)
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1970-1972
+      - 1973-1991
+      top_trims:
+      - removable-top 4x4
+      - Sierra Classic
+      body:
+      - suv
+      value_tier: b
+      notes: GMC twin of K5 Blazer
+    - model: Sierra / C1500 (Squarebody)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1973-1987
+      top_trims:
+      - Sierra Grande
+      - Sierra Classic
+      - High Sierra
+      - K15 4x4
+      body:
+      - pickup
+      value_tier: b
+      notes: GMC twin of Chevy squarebody
+  hudson:
+    models:
+    - model: Italia
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1954-1955
+      top_trims:
+      - Touring-bodied
+      body:
+      - coupe
+      value_tier: s
+      notes: Carrozzeria Touring coachbuilt; only 26 built; $495k
+    - model: Hornet
+      archetypes:
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1951-1954
+      top_trims:
+      - Twin H-Power
+      - 7X racing engine
+      - Hollywood hardtop
+      body:
+      - coupe
+      - hardtop
+      - convertible
+      - sedan
+      value_tier: a
+      notes: Fabulous Hudson Hornet NASCAR legend, step-down body
+  imperial:
+    models:
+    - model: Imperial
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      - lowrider
+      desirable_years:
+      - 1955-1966
+      top_trims:
+      - Crown
+      - LeBaron
+      - Crown Imperial
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: '''57-63 Exner ''Forward Look'' fins prized'
+  international:
+    models:
+    - model: Scout 80 / 800
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1961-1971
+      top_trims:
+      - '80'
+      - 800A
+      - 800B
+      - Sportop
+      body:
+      - suv
+      - utility
+      value_tier: a
+      notes: Original Scout rising; new Scout revival boosting demand
+    - model: Scout II
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1971-1980
+      top_trims:
+      - Traveler
+      - Terra
+      - Rallye
+      - SSII
+      body:
+      - suv
+      - pickup
+      value_tier: a
+      notes: Most popular Scout; Traveltop restomods strong
+    - model: Pickup (Light Line)
+      archetypes:
+      - classic_truck
+      - restomod_pro_touring
+      desirable_years:
+      - 1953-1975
+      top_trims:
+      - '1100'
+      - '1010'
+      - Bonus Load
+      body:
+      - pickup
+      value_tier: b
+      notes: IH light-line trucks; undervalued, rising
+    - model: Travelall
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1961-1975
+      top_trims:
+      - '1010'
+      - '1110'
+      - 4x4
+      body:
+      - suv
+      - wagon
+      value_tier: b
+      notes: Suburban rival; 4x4 examples climbing
+  jaguar:
+    models:
+    - model: E-Type (XKE)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1961-1974
+      top_trims:
+      - Series 1
+      - Series 1 3.8
+      - Series 3 V12
+      body:
+      - coupe
+      - convertible
+      - fastback
+      - roadster
+      value_tier: s
+      notes: Series 1 roadster grail; covered-headlight cars top money
+    - model: XK120 / 140 / 150
+      archetypes:
+      - collectible_import
+      - full_classic_prewar
+      desirable_years:
+      - 1948-1961
+      top_trims:
+      - XK120
+      - XK140
+      - XK150
+      body:
+      - coupe
+      - convertible
+      - roadster
+      value_tier: a
+      notes: Postwar classic roadsters; XK120 alloy top-tier
+  jeep:
+    models:
+    - model: CJ-7
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1976-1986
+      top_trims:
+      - Renegade
+      - Golden Eagle
+      - Laredo
+      body:
+      - utility
+      - suv
+      value_tier: a
+      notes: Up 17% Hagerty index; clean Renegade/Laredo hot
+    - model: Grand Wagoneer (SJ)
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1984-1991
+      top_trims:
+      - Final Edition
+      - woodgrain
+      body:
+      - suv
+      - wagon
+      value_tier: a
+      notes: Median ~$46k, tops $150k; restomods grail-adjacent
+    - model: Wagoneer (SJ)
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1963-1979
+      top_trims:
+      - Super Wagoneer
+      - Wagoneer Limited
+      body:
+      - suv
+      - wagon
+      value_tier: a
+      notes: Pioneering luxury 4x4; Super Wagoneer rare/prized
+    - model: CJ-2A / CJ-3A / CJ-3B
+      archetypes:
+      - early_4x4_suv
+      desirable_years:
+      - 1945-1968
+      top_trims:
+      - CJ-2A
+      - CJ-3A
+      - CJ-3B
+      body:
+      - utility
+      - suv
+      value_tier: b
+      notes: First civilian Jeeps; flat-fender restoration favorites
+    - model: CJ-5
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1955-1983
+      top_trims:
+      - Renegade
+      - Golden Eagle
+      - V8 304
+      body:
+      - utility
+      - suv
+      value_tier: b
+      notes: Long-running icon; Renegade/Golden Eagle most desirable
+    - model: Gladiator / J-series (SJ)
+      archetypes:
+      - classic_truck
+      - early_4x4_suv
+      desirable_years:
+      - 1963-1988
+      top_trims:
+      - Gladiator
+      - J10
+      - Honcho
+      - Golden Eagle
+      body:
+      - pickup
+      value_tier: b
+      notes: Wagoneer-based truck; Honcho/Golden Eagle packages
+    - model: Jeepster Commando
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1966-1973
+      top_trims:
+      - Commando
+      - Hurst SC-1
+      - convertible
+      body:
+      - suv
+      - convertible
+      - pickup
+      value_tier: b
+      notes: Stylish small 4x4; Hurst SC-1 collectible
+    - model: Willys Wagon / Pickup
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1946-1965
+      top_trims:
+      - Utility Wagon
+      - 4x4
+      - Maverick
+      body:
+      - wagon
+      - suv
+      - pickup
+      value_tier: b
+      notes: First all-steel station wagon; LS-swapped restomods popular
+  kaiser:
+    models:
+    - model: Kaiser Darrin
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - '1954'
+      top_trims:
+      - Darrin 161
+      body:
+      - roadster
+      - convertible
+      value_tier: s
+      notes: Grail; sliding pocket doors; only 435 built
+    - model: Henry J
+      archetypes:
+      - gasser
+      - traditional_hot_rod
+      desirable_years:
+      - 1951-1954
+      top_trims:
+      - gasser builds
+      body:
+      - coupe
+      - sedan
+      value_tier: b
+      notes: Compact/light/cheap = classic gasser platform
+  lamborghini:
+    models:
+    - model: Classic (Miura/Countach/Espada)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1966-1990
+      top_trims:
+      - Miura
+      - Countach
+      - Espada
+      body:
+      - coupe
+      value_tier: s
+      notes: Exotic; Miura/Countach blue-chip
+  land-rover:
+    models:
+    - model: Defender (90 / 110)
+      archetypes:
+      - early_4x4_suv
+      - restomod_pro_touring
+      desirable_years:
+      - 1983-2016
+      top_trims:
+      - '90'
+      - '110'
+      - NAS
+      - Heritage
+      body:
+      - suv
+      - pickup
+      value_tier: a
+      notes: US-market NAS imports premium; restomods $200k+
+    - model: Series I / II / III
+      archetypes:
+      - early_4x4_suv
+      - collectible_import
+      desirable_years:
+      - 1948-1985
+      top_trims:
+      - Series I 80in
+      - Series IIA
+      - Series III
+      body:
+      - suv
+      - utility
+      - pickup
+      value_tier: a
+      notes: Series I most valuable; restomods strong globally
+  lincoln:
+    models:
+    - model: Continental (Mark I)
+      archetypes:
+      - full_classic_prewar
+      - custom_kustom
+      desirable_years:
+      - 1940-1948
+      top_trims:
+      - Cabriolet
+      - V12
+      body:
+      - coupe
+      - convertible
+      value_tier: a
+      notes: Edsel Ford's V12 design icon; CCCA Full Classic
+    - model: Continental (suicide-door)
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      - lowrider
+      desirable_years:
+      - 1961-1969
+      top_trims:
+      - Convertible
+      - 462 V8
+      - 460 V8
+      body:
+      - convertible
+      - sedan
+      value_tier: a
+      notes: Rear-hinged 'suicide door' icon; 4-door convertible the prize
+    - model: Continental Mark II
+      archetypes:
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1956-1957
+      top_trims:
+      - Mark II
+      body:
+      - coupe
+      value_tier: a
+      notes: Hand-built ultra-luxury coupe
+    - model: Model K / KB V12
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1931-1939
+      top_trims:
+      - KB LeBaron roadster
+      - Brunn convertible victoria
+      body:
+      - roadster
+      - convertible
+      - coupe
+      - sedan
+      value_tier: a
+      notes: 447ci V12; CCCA Full Classic; open coachbuilt s-tier
+    - model: Continental Mark III-V
+      archetypes:
+      - custom_kustom
+      desirable_years:
+      - 1969-1971
+      - 1972-1976
+      - 1977-1979
+      top_trims:
+      - Designer Series
+      - Diamond Jubilee
+      - 460 V8
+      body:
+      - coupe
+      value_tier: c
+      notes: Personal-luxury; Designer Series most collectible
+  lotus:
+    models:
+    - model: Elan / Europa / Esprit
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1962-2004
+      top_trims:
+      - Elan Sprint
+      - Europa Twin Cam
+      - Esprit Turbo
+      body:
+      - convertible
+      - coupe
+      - roadster
+      value_tier: b
+      notes: Lightweight Chapman classics; Esprit S1 (Bond)
+  mazda:
+    models:
+    - model: RX-7 (FB/FC/FD)
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1978-2002
+      top_trims:
+      - FD3S Twin Turbo
+      - FC Turbo II
+      - Spirit R
+      body:
+      - coupe
+      value_tier: a
+      notes: FD (92-95 US) the grail rotary, s-tier clean
+    - model: MX-5 Miata (NA)
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1989-1997
+      top_trims:
+      - M Edition
+      - R-Package
+      body:
+      - convertible
+      - roadster
+      value_tier: c
+      notes: NA pop-up Miata rising
+  mercedes:
+    models:
+    - model: 300SL Gullwing / Roadster
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1954-1963
+      top_trims:
+      - Gullwing
+      - Roadster
+      body:
+      - coupe
+      - roadster
+      value_tier: s
+      notes: Million-dollar blue-chip grail
+    - model: 190SL
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1955-1963
+      top_trims: []
+      body:
+      - convertible
+      - roadster
+      value_tier: a
+      notes: Entry to 300SL styling; strong holder
+    - model: 280SL Pagoda (W113)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1963-1971
+      top_trims:
+      - 280SL
+      - 230SL
+      - 250SL
+      body:
+      - convertible
+      - roadster
+      - coupe
+      value_tier: a
+      notes: Pagoda hardtop; 280SL most desirable
+    - model: SL (R107)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1971-1989
+      top_trims:
+      - 450SL
+      - 560SL
+      body:
+      - convertible
+      - roadster
+      value_tier: b
+      notes: 560SL (86-89) most sought
+  mercury:
+    models:
+    - model: Comet / Cyclone (1964-1967)
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1964-1967
+      top_trims:
+      - Cyclone GT
+      - '427'
+      - A/FX
+      body:
+      - hardtop
+      - coupe
+      value_tier: a
+      notes: '''66-67 Comet 427 and A/FX drag cars grail'
+    - model: Cougar / XR-7
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1970
+      top_trims:
+      - XR-7
+      - GT-E 427/428
+      - Eliminator
+      body:
+      - hardtop
+      - convertible
+      - coupe
+      value_tier: a
+      notes: GT-E 427/428 rare blue-chip; Eliminator 428 SCJ to $220k
+    - model: Cyclone / Spoiler (1968-1971)
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1968-1971
+      top_trims:
+      - Cyclone GT
+      - Spoiler II
+      - 428 CJ
+      - 429 CJ
+      body:
+      - fastback
+      - hardtop
+      value_tier: a
+      notes: '''69 Spoiler II NASCAR aero cars the grail'
+    - model: Eight / Custom (lead sled)
+      archetypes:
+      - custom_kustom
+      - traditional_hot_rod
+      desirable_years:
+      - 1939-1948
+      - 1949-1951
+      top_trims:
+      - Monterey
+      - Coupe
+      - Convertible
+      body:
+      - coupe
+      - convertible
+      - sedan
+      value_tier: a
+      notes: Definitive lead sled (Hirohata Merc); chopped '49-51 icon
+    - model: Marauder / S-55
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      desirable_years:
+      - 1963-1970
+      top_trims:
+      - S-55
+      - X-100
+      - '427'
+      - '429'
+      body:
+      - fastback
+      - hardtop
+      - convertible
+      value_tier: b
+      notes: Full-size Merc muscle
+  mg:
+    models:
+    - model: MGA
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1955-1962
+      top_trims:
+      - MGA 1600
+      - Twin Cam
+      body:
+      - convertible
+      - coupe
+      - roadster
+      value_tier: b
+      notes: Twin Cam rare (a-tier)
+    - model: MGB
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1962-1980
+      top_trims:
+      - MGB
+      - MGB GT
+      - MGC
+      body:
+      - convertible
+      - coupe
+      - roadster
+      value_tier: c
+      notes: Chrome-bumper pre-74 preferred; abundant project
+  nash:
+    models:
+    - model: Nash-Healey
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1951-1954
+      top_trims:
+      - Pinin Farina roadster
+      - Le Mans Coupe
+      body:
+      - roadster
+      - coupe
+      value_tier: s
+      notes: America's first postwar sports car; 506 built
+    - model: Metropolitan
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1954-1962
+      top_trims:
+      - convertible
+      - hardtop
+      body:
+      - convertible
+      - hardtop
+      - coupe
+      value_tier: c
+      notes: Austin-built subcompact, cult charm
+  nissan:
+    models:
+    - model: Skyline GT-R (R32/R33/R34)
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1989-2002
+      top_trims:
+      - V-Spec
+      - Nismo
+      - V-Spec II Nur
+      body:
+      - coupe
+      value_tier: s
+      notes: Godzilla; US-legal via 25yr import; R34 six-figure routine
+    - model: 300ZX (Z32) Twin Turbo
+      archetypes:
+      - modern_collectible
+      - collectible_import
+      desirable_years:
+      - 1990-1996
+      top_trims:
+      - Twin Turbo
+      - TT 5-speed
+      body:
+      - coupe
+      - convertible
+      value_tier: b
+      notes: Clean low-mile 5MT rising
+    - model: Patrol (60-series)
+      archetypes:
+      - early_4x4_suv
+      - collectible_import
+      desirable_years:
+      - 1960-1980
+      top_trims:
+      - L60
+      - hardtop
+      body:
+      - suv
+      - utility
+      value_tier: b
+      notes: FJ40 contemporary rival; rare in US
+  oldsmobile:
+    models:
+    - model: 442 / Cutlass / F-85
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1964-1967
+      - 1968-1972
+      top_trims:
+      - 4-4-2
+      - W-30
+      - W-31
+      - Cutlass S
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: W-30 442 top-tier; convertibles desirable
+    - model: Hurst/Olds
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - modern_collectible
+      desirable_years:
+      - 1968-1969
+      - '1972'
+      - 1983-1984
+      top_trims:
+      - '455'
+      - W-46
+      - G-body H/O
+      body:
+      - coupe
+      - hardtop
+      value_tier: a
+      notes: Limited-run Hurst-badged Olds
+    - model: 88 (Rocket 88)
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      - muscle_car
+      desirable_years:
+      - 1949-1953
+      - 1955-1961
+      top_trims:
+      - Rocket 88
+      - Super 88
+      - J-2 Tri-Power
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: Original 'first muscle car' Rocket 88
+    - model: Toronado
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      desirable_years:
+      - 1966-1970
+      top_trims:
+      - W-34
+      body:
+      - coupe
+      value_tier: b
+      notes: First-gen FWD; '66-'67 most collectible
+    - model: '98'
+      archetypes:
+      - custom_kustom
+      - lowrider
+      desirable_years:
+      - 1948-1953
+      - 1957-1964
+      top_trims:
+      - Starfire
+      - Holiday hardtop
+      body:
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: c
+      notes: Convertibles/Starfire most desirable
+    - model: Cutlass Supreme (G-body)
+      archetypes:
+      - muscle_car
+      - lowrider
+      - custom_kustom
+      desirable_years:
+      - 1973-1977
+      - 1978-1988
+      top_trims:
+      - '442'
+      - Hurst/Olds
+      body:
+      - coupe
+      - hardtop
+      value_tier: c
+      notes: G-body lowrider/custom favorite
+    - model: Vista Cruiser
+      archetypes:
+      - restomod_pro_touring
+      - custom_kustom
+      desirable_years:
+      - 1964-1972
+      top_trims:
+      - Vista roof
+      body:
+      - wagon
+      value_tier: c
+      notes: Skylight-roof A-body wagon; restomod base
+  packard:
+    models:
+    - model: One-Eighty Darrin
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1937-1942
+      top_trims:
+      - Darrin
+      - Custom Super Eight
+      body:
+      - convertible
+      - sedan
+      value_tier: s
+      notes: All Darrin-Packards CCCA Full Classics; <200 built
+    - model: Twelve / Super Eight (Full Classic)
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1933-1939
+      top_trims:
+      - Dietrich Individual Custom
+      - convertible victoria
+      - LeBaron
+      body:
+      - convertible
+      - roadster
+      - sedan
+      - coupe
+      value_tier: s
+      notes: CCCA Full Classic; V12; Dietrich open cars to $4.13M
+    - model: Caribbean
+      archetypes:
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1953-1956
+      top_trims:
+      - Caribbean convertible
+      - 1956 hardtop
+      body:
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: Most collectible postwar Packard; high sale $165k
+  pierce-arrow:
+    models:
+    - model: Silver Arrow
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - '1933'
+      top_trims:
+      - Silver Arrow fastback
+      body:
+      - sedan
+      - fastback
+      value_tier: s
+      notes: Aerodynamic streamliner, only 5 built; 100-point grail
+  plymouth:
+    models:
+    - model: Barracuda / 'Cuda
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1967-1969
+      - 1970-1971
+      top_trims:
+      - Hemi 'Cuda
+      - '''Cuda 440 Six Barrel'
+      - AAR
+      - Formula S
+      body:
+      - coupe
+      - convertible
+      - fastback
+      - hardtop
+      value_tier: s
+      notes: 1970-71 Hemi 'Cuda convertible the grail (millions)
+    - model: Road Runner Superbird
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - '1970'
+      top_trims:
+      - Hemi Superbird
+      - 440 Six Barrel
+      body:
+      - coupe
+      - hardtop
+      value_tier: s
+      notes: Plymouth winged car; ~1,920 built; Hemi grail-tier
+    - model: GTX
+      archetypes:
+      - muscle_car
+      desirable_years:
+      - 1967-1971
+      top_trims:
+      - Hemi GTX
+      - 440 Super Commando
+      - 440 Six Barrel
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: '''gentleman''s muscle car''; Hemi cars top-tier'
+    - model: Road Runner
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1968-1971
+      top_trims:
+      - Hemi
+      - 440 Six Barrel
+      - A12
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: a
+      notes: Budget B-body; '69 A12 440 Six Barrel lift-off hood prized
+    - model: Savoy
+      archetypes:
+      - gasser
+      - muscle_car
+      desirable_years:
+      - 1962-1964
+      top_trims:
+      - Max Wedge
+      - 426 Super Stock
+      body:
+      - coupe
+      - sedan
+      value_tier: a
+      notes: Lightweight Max Wedge drag cars very valuable
+    - model: Belvedere
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      - gasser
+      desirable_years:
+      - 1957-1958
+      - 1965-1967
+      top_trims:
+      - Belvedere II
+      - Hemi Super Stock
+      body:
+      - coupe
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: '''65-66 426 Hemi Super Stock grail-rare; gasser donor'
+    - model: Duster 340
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1970-1973
+      top_trims:
+      - Duster 340
+      - Duster 360
+      body:
+      - coupe
+      - fastback
+      value_tier: b
+      notes: Lightweight 340 small-block; affordable Mopar muscle
+    - model: Fury (1956-1958)
+      archetypes:
+      - custom_kustom
+      - full_classic_prewar
+      desirable_years:
+      - 1956-1958
+      top_trims:
+      - Fury
+      - Golden Commando
+      body:
+      - coupe
+      - hardtop
+      value_tier: b
+      notes: '''Christine'' fame; gold-trimmed sport hardtop'
+    - model: Prowler
+      archetypes:
+      - modern_collectible
+      - traditional_hot_rod
+      desirable_years:
+      - '1997'
+      - 1999-2002
+      top_trims:
+      - Prowler
+      - Chrysler Prowler
+      body:
+      - roadster
+      - convertible
+      value_tier: b
+      notes: Factory retro hot rod; aluminum body
+    - model: Valiant / Scamp
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - lowrider
+      desirable_years:
+      - 1960-1976
+      top_trims:
+      - Signet
+      - Scamp
+      - Valiant 200
+      body:
+      - coupe
+      - hardtop
+      - sedan
+      - convertible
+      value_tier: c
+      notes: A-body; lowrider/restomod donor; early styling collectible
+  pontiac:
+    models:
+    - model: GTO
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1964-1967
+      - 1968-1972
+      top_trims:
+      - The Judge
+      - Ram Air III
+      - Ram Air IV
+      - 455 HO
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: s
+      notes: Original muscle car; Judge/Ram Air IV grails
+    - model: Catalina
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      - traditional_hot_rod
+      desirable_years:
+      - 1959-1964
+      - 1965-1970
+      top_trims:
+      - 2+2
+      - 421 Super Duty
+      - Ventura
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      value_tier: a
+      notes: '''62-''63 421 SD lightweight drag cars grails'
+    - model: Firebird / Trans Am
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      - modern_collectible
+      desirable_years:
+      - 1967-1969
+      - 1970-1981
+      - 1982-1992
+      top_trims:
+      - Trans Am
+      - Ram Air
+      - Super Duty 455
+      - Bandit
+      - GTA
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: a
+      notes: '''69, SD-455, ''77 Bandit T/A most desirable'
+    - model: Bonneville
+      archetypes:
+      - custom_kustom
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - '1957'
+      - 1958-1960
+      - 1961-1964
+      top_trims:
+      - Tri-Power 389
+      - '421'
+      body:
+      - convertible
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: '''57 fuelie rare; early convertibles desirable'
+    - model: Grand Prix
+      archetypes:
+      - muscle_car
+      - custom_kustom
+      - restomod_pro_touring
+      desirable_years:
+      - 1962-1968
+      - 1969-1972
+      top_trims:
+      - SJ
+      - '421'
+      - 455 HO
+      - Model J
+      body:
+      - coupe
+      - hardtop
+      value_tier: b
+      notes: '''69-''72 SJ personal-luxury muscle'
+    - model: LeMans / Tempest
+      archetypes:
+      - muscle_car
+      - restomod_pro_touring
+      desirable_years:
+      - 1961-1963
+      - 1964-1972
+      top_trims:
+      - GTO option
+      - Sprint OHC-6
+      body:
+      - coupe
+      - convertible
+      - hardtop
+      value_tier: b
+      notes: GTO donor; '63 Super Duty rare
+    - model: Safari (wagon)
+      archetypes:
+      - custom_kustom
+      - restomod_pro_touring
+      desirable_years:
+      - 1955-1957
+      top_trims:
+      - 2-door Safari
+      body:
+      - wagon
+      value_tier: b
+      notes: Pontiac's Nomad-twin two-door hardtop wagon
+    - model: Chieftain / Star Chief
+      archetypes:
+      - custom_kustom
+      - traditional_hot_rod
+      desirable_years:
+      - 1955-1957
+      - 1958-1960
+      top_trims:
+      - Star Chief convertible
+      - Tri-Power
+      body:
+      - convertible
+      - hardtop
+      - sedan
+      - wagon
+      value_tier: c
+      notes: Mid-'50s Pontiac customs
+    - model: Fiero
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1984-1988
+      top_trims:
+      - GT
+      - Formula
+      body:
+      - coupe
+      - fastback
+      value_tier: c
+      notes: Mid-engine; '88 GT most desirable
+  porsche:
+    models:
+    - model: '356'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1948-1965
+      top_trims:
+      - Speedster
+      - Carrera
+      - Super 90
+      body:
+      - coupe
+      - convertible
+      - roadster
+      value_tier: s
+      notes: Speedster/Carrera grail-tier; coupes attainable
+    - model: 911 (air-cooled)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1964-1998
+      top_trims:
+      - Carrera RS
+      - Turbo (930)
+      - '964'
+      - '993'
+      body:
+      - coupe
+      - convertible
+      - fastback
+      value_tier: a
+      notes: Early SWB & RS s-tier; 993 last air-cooled climbing
+    - model: '912'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1965-1969
+      top_trims: []
+      body:
+      - coupe
+      - convertible
+      value_tier: b
+      notes: 4-cyl entry to 911 body; affordable air-cooled
+    - model: '914'
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1969-1976
+      top_trims:
+      - 914/6
+      body:
+      - roadster
+      value_tier: b
+      notes: Mid-engine; 914/6 the desirable variant
+  studebaker:
+    models:
+    - model: Avanti
+      archetypes:
+      - modern_collectible
+      - restomod_pro_touring
+      desirable_years:
+      - 1963-1964
+      top_trims:
+      - R3 supercharged
+      - R2
+      - R1
+      body:
+      - coupe
+      value_tier: a
+      notes: Loewy fiberglass halo coupe, <6,000 built
+    - model: Golden Hawk
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1956-1958
+      top_trims:
+      - supercharged 289
+      - Packard 352 V8
+      body:
+      - hardtop
+      - coupe
+      value_tier: a
+      notes: Most powerful/luxurious Hawk (275hp)
+    - model: Champion / Commander
+      archetypes:
+      - traditional_hot_rod
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1947-1953
+      top_trims:
+      - Starlight coupe
+      - Starliner hardtop
+      - bullet-nose
+      body:
+      - coupe
+      - hardtop
+      - sedan
+      value_tier: b
+      notes: Loewy/Starliner coupes and bullet-nose iconic
+    - model: Gran Turismo Hawk
+      archetypes:
+      - modern_collectible
+      desirable_years:
+      - 1962-1964
+      top_trims:
+      - R2 supercharged
+      - Super Hawk
+      body:
+      - coupe
+      value_tier: b
+      notes: Brooks Stevens restyle; R2 cars a-tier
+    - model: Lark
+      archetypes:
+      - muscle_car
+      - modern_collectible
+      desirable_years:
+      - 1959-1964
+      top_trims:
+      - Daytona
+      - R1/R2 supercharged
+      body:
+      - hardtop
+      - convertible
+      - sedan
+      - wagon
+      value_tier: b
+      notes: Supercharged R-series and Daytona the sleeper-muscle picks
+  stutz:
+    models:
+    - model: Bearcat / DV-32
+      archetypes:
+      - full_classic_prewar
+      desirable_years:
+      - 1929-1934
+      top_trims:
+      - DV-32 Super Bearcat
+      - Blackhawk speedster
+      body:
+      - roadster
+      - convertible
+      - coupe
+      value_tier: a
+      notes: DV-32 32-valve straight-8; CCCA Full Classic
+  toyota:
+    models:
+    - model: 2000GT
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1967-1970
+      top_trims: []
+      body:
+      - coupe
+      value_tier: s
+      notes: Million-dollar Japanese grail; extremely rare
+    - model: Land Cruiser FJ40
+      archetypes:
+      - early_4x4_suv
+      - collectible_import
+      - restomod_pro_touring
+      desirable_years:
+      - 1960-1984
+      top_trims:
+      - FJ40
+      - BJ40 diesel
+      body:
+      - suv
+      - utility
+      value_tier: s
+      notes: Blue-chip grail; FJ Company restomods $150k+
+    - model: Land Cruiser FJ45 / FJ55
+      archetypes:
+      - early_4x4_suv
+      - classic_truck
+      desirable_years:
+      - 1963-1984
+      - 1967-1980
+      top_trims:
+      - FJ45 pickup
+      - FJ55 'Iron Pig'
+      body:
+      - pickup
+      - suv
+      - wagon
+      value_tier: a
+      notes: Rare LWB pickup and FJ55 wagon rising fast
+    - model: Supra Mk4 (A80)
+      archetypes:
+      - collectible_import
+      - modern_collectible
+      desirable_years:
+      - 1993-1998
+      top_trims:
+      - Twin Turbo 6-speed
+      body:
+      - coupe
+      value_tier: a
+      notes: 2JZ TT 6MT; stock low-mile cars s-tier
+    - model: Corolla AE86
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1983-1987
+      top_trims:
+      - GT-S
+      - SR5
+      body:
+      - coupe
+      - fastback
+      value_tier: b
+      notes: Hachi-Roku drift/touge icon
+    - model: Hilux (early)
+      archetypes:
+      - collectible_import
+      - classic_truck
+      desirable_years:
+      - 1968-1983
+      top_trims:
+      - SR5
+      - 4x4
+      body:
+      - pickup
+      value_tier: b
+      notes: Early Hilux/4x4 SR5 cult following
+  triumph:
+    models:
+    - model: TR series (TR3/4/6)
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1955-1976
+      top_trims:
+      - TR3A
+      - TR4
+      - TR6
+      body:
+      - convertible
+      - roadster
+      value_tier: b
+      notes: Project-friendly British roadsters
+  volkswagen:
+    models:
+    - model: Bus / Transporter (Type 2)
+      archetypes:
+      - collectible_import
+      - custom_kustom
+      desirable_years:
+      - 1950-1979
+      top_trims:
+      - 23-Window Samba
+      - Single/Double Cab
+      body:
+      - utility
+      - pickup
+      value_tier: a
+      notes: Split-window 23-window Samba s-tier
+    - model: Beetle (Type 1)
+      archetypes:
+      - collectible_import
+      - custom_kustom
+      desirable_years:
+      - 1949-1979
+      top_trims:
+      - Split-Window
+      - Oval-Window
+      - Cabriolet
+      body:
+      - coupe
+      - convertible
+      value_tier: b
+      notes: Pre-67 split/oval premium; Cabriolet a-tier
+    - model: Karmann Ghia
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1955-1974
+      top_trims: []
+      body:
+      - coupe
+      - convertible
+      value_tier: b
+      notes: Styled VW; low-light early cars desirable
+  volvo:
+    models:
+    - model: P1800
+      archetypes:
+      - collectible_import
+      desirable_years:
+      - 1961-1973
+      top_trims:
+      - 1800E
+      - 1800ES
+      body:
+      - coupe
+      - wagon
+      value_tier: b
+      notes: Saint coupe; 1800ES 'shooting brake' desirable
+  willys:
+    models:
+    - model: Americar
+      archetypes:
+      - gasser
+      - traditional_hot_rod
+      - custom_kustom
+      desirable_years:
+      - 1937-1942
+      top_trims:
+      - DeLuxe
+      - Speedway
+      body:
+      - coupe
+      - sedan
+      - wagon
+      - pickup
+      value_tier: a
+      notes: Gasser body family; pro-street coupes to $217k
+    - model: Willys coupe/sedan/pickup (gasser)
+      archetypes:
+      - gasser
+      - traditional_hot_rod
+      - restomod_pro_touring
+      desirable_years:
+      - 1933-1942
+      top_trims:
+      - 1933 (Ohio George)
+      - 1940-1941 (Stone-Woods-Cook)
+      body:
+      - coupe
+      - sedan
+      - pickup
+      value_tier: a
+      notes: 'THE #1 gasser icon; real steel bodies scarce, six-figures'
+    - model: Jeepster (VJ)
+      archetypes:
+      - early_4x4_suv
+      - custom_kustom
+      - modern_collectible
+      desirable_years:
+      - 1948-1951
+      top_trims:
+      - VJ-2
+      - VJ-3
+      body:
+      - convertible
+      value_tier: b
+      notes: Phaeton-style civilian convertible by Brooks Stevens
+engines:
+  modern_swaps:
+    gm_ls:
+      family: GM LS
+      members:
+      - LS1
+      - LS2
+      - LS3
+      - LS6
+      - LS7
+      - LSA
+      - LS9
+      value: high
+      notes: deepest aftermarket; default restomod swap
+    gm_lt:
+      family: GM LT (Gen V)
+      members:
+      - LT1
+      - LT4
+      value: premium
+      notes: LT4 swap > stock survivor (Benny's thesis); cleaner, more power, command premium
+    ford_coyote:
+      family: Ford Coyote 5.0
+      members:
+      - Coyote
+      - Gen2/Gen3
+      - Aluminator
+      value: high
+    mopar_hemi:
+      family: Modern Hemi
+      members:
+      - '5.7'
+      - 6.2 Hellcat
+      - Hellephant 426
+      value: premium
+  classic_v8:
+    sbc:
+      family: Small-Block Chevy
+      members:
+      - '283'
+      - '327'
+      - '350'
+      - '400'
+      value: medium
+    bbc:
+      family: Big-Block Chevy
+      members:
+      - '396'
+      - '402'
+      - '427'
+      - '454'
+      - L88
+      - ZL1
+      value: high
+    ford_fe:
+      family: Ford FE
+      members:
+      - '390'
+      - '427'
+      - 428 Cobra Jet
+      value: high
+    ford_windsor:
+      family: Ford Windsor
+      members:
+      - '289'
+      - '302'
+      - 351W
+      - Boss 302
+      - Boss 429
+      value: high
+    pontiac:
+      family: Pontiac V8
+      members:
+      - '389'
+      - '400'
+      - '455'
+      - Ram Air
+      value: medium
+    mopar_b_rb:
+      family: Mopar B/RB
+      members:
+      - '383'
+      - '440'
+      - 440 Six Pack
+      value: high
+    mopar_hemi_426:
+      family: 426 Hemi (elephant)
+      members:
+      - 426 Hemi
+      value: grail
+      notes: single biggest value multiplier in muscle
+build_signals:
+  drivetrain:
+  - engine swap
+  - crate engine
+  - supercharged
+  - fuel injected
+  - EFI
+  - manual
+  - automatic
+  - 5-speed
+  - 6-speed
+  - T56
+  - 4L60
+  - overdrive
+  - posi
+  - rear end swap
+  suspension:
+  - coilover
+  - coilovers
+  - IFS
+  - independent front
+  - four-link
+  - 4-link
+  - air ride
+  - bagged
+  - tubular control arms
+  - subframe connectors
+  - Detroit Speed
+  - Ridetech
+  brakes:
+  - disc conversion
+  - four-wheel disc
+  - Wilwood
+  - Baer
+  - big brake
+  wheels:
+  - staggered
+  - forged
+  - Forgeline
+  - American Racing
+  - Torq Thrust
+  - billet
+  interior:
+  - custom interior
+  - Vintage Air
+  - A/C
+  - restomod interior
+  - digital dash
+  - Dakota Digital
+  - roll cage
+  body:
+  - frame-off
+  - rotisserie
+  - chopped
+  - channeled
+  - shaved
+  - PPG
+  - show paint
+  - metalwork
+positive_keywords:
+- restomod
+- resto mod
+- resto-mod
+- pro touring
+- pro-touring
+- numbers matching
+- matching numbers
+- frame off
+- frame-off
+- rotisserie
+- LS swap
+- LS swapped
+- LT4
+- Coyote swap
+- coilover
+- fuel injected
+- big block
+- small block
+- 4-speed
+- Hemi
+- Cobra Jet
+- survivor
+- barn find
+- one owner
+- rust free
+- California car
+- build sheet
+- documented
+deal_signals:
+- motivated seller
+- must sell
+- need it gone
+- priced to sell
+- moving
+- estate sale
+- estate find
+- project
+- unfinished project
+- started project
+- good bones
+- ran when parked
+- no time to finish
+- lost interest
+- rolling chassis
+- needs assembly
+- 50% done
+- 70% done
+caution_keywords:
+- replica
+- kit car
+- clone
+- tribute
+- recreation
+- salvage title
+- flood
+- fire damage
+- bill of sale only
+- no title
+exclusions:
+  body_types:
+  - minivan
+  - modern econobox
+  - commuter
+  - daily driver beater
+  note: 'Broad ingestion then filter — do not hard-exclude at scrape time; let the deal-scorer use this.
+    A non-target make in great-deal condition can still be a flip; defer judgment.
+
+    '

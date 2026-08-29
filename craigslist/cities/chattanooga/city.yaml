@@ -1,0 +1,5 @@
+# chattanooga — Craigslist Tennessee. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: chattanooga
+region: us
+state: TN
+cadence_hours: 12

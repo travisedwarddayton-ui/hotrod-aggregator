@@ -1,0 +1,5 @@
+# auburn — Craigslist Alabama. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: auburn
+region: us
+state: AL
+cadence_hours: 12

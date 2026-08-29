@@ -1,0 +1,473 @@
+import 'dart:async';
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'api.dart';
+import 'models.dart';
+
+void main() => runApp(const HotrodMonitorApp());
+
+// Palette matched to the V Rides Garage "Car-Buying Dashboard" gameplan deck: warm near-black
+// charcoal + antique gold, monochrome (the deck has no blue). Secondary accent is a muted bronze,
+// replacing the off-brand ocean blue.
+const _bg = Color(0xFF100D0B); // warm near-black charcoal (deck page background)
+const _card = Color(0xFF1A1511); // warm dark panel (deck cards)
+const _gold = Color(0xFFC9A24B); // antique gold (deck headline / $ figures / eyebrows)
+const _bronze = Color(0xFFB08D57); // muted bronze secondary
+
+class HotrodMonitorApp extends StatelessWidget {
+  const HotrodMonitorApp({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'V Rides Inventory',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        useMaterial3: true,
+        scaffoldBackgroundColor: _bg,
+        colorScheme: ColorScheme.fromSeed(
+            seedColor: _gold, brightness: Brightness.dark, surface: _card),
+        cardColor: _card,
+      ),
+      home: const Dashboard(),
+    );
+  }
+}
+
+class Dashboard extends StatefulWidget {
+  const Dashboard({super.key});
+  @override
+  State<Dashboard> createState() => _DashboardState();
+}
+
+class _DashboardState extends State<Dashboard> {
+  final _api = ApiClient();
+  Stats? _stats;
+  List<Listing> _items = [];
+  int _tab = 0; // 0 = For Sale, 1 = Sold
+  bool _targetsOnly = true; // dashboard is the buy-list: collectables only by default
+  String _sort = 'score'; // score | price_desc | price_asc
+
+  static const _sortLabels = {
+    'score': 'Best match',
+    'price_desc': 'Price: high → low',
+    'price_asc': 'Price: low → high',
+  };
+  bool _loading = true;
+  String? _error;
+  Timer? _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    _refresh();
+    _timer = Timer.periodic(const Duration(seconds: 10), (_) => _refresh(silent: true));
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  Future<void> _refresh({bool silent = false}) async {
+    if (!silent) setState(() => _loading = true);
+    try {
+      final stats = await _api.fetchStats();
+      final items = await _api.fetchListings(
+        status: _tab == 0 ? 'active' : 'inactive',
+        sort: _sort,
+        targetsOnly: _targetsOnly,
+      );
+      if (!mounted) return;
+      setState(() {
+        _stats = stats;
+        _items = items;
+        _loading = false;
+        _error = null;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _error = '$e';
+        _loading = false;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(
+        child: Column(children: [
+          _topBar(),
+          _controls(),
+          Expanded(
+            child: _error != null
+                ? _ErrorView(error: _error!, baseUrl: _api.baseUrl, onRetry: _refresh)
+                : RefreshIndicator(
+                    onRefresh: _refresh,
+                    color: _gold,
+                    child: _loading && _items.isEmpty
+                        ? const Center(child: CircularProgressIndicator(color: _gold))
+                        : _items.isEmpty
+                            ? _emptyView()
+                            : _grid(),
+                  ),
+          ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _topBar() {
+    final s = _stats;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 10),
+      decoration: BoxDecoration(
+        color: _bg,
+        border: Border(bottom: BorderSide(color: _gold.withValues(alpha: 0.35))),
+      ),
+      child: Row(children: [
+        const Icon(Icons.local_fire_department, color: _gold, size: 26),
+        const SizedBox(width: 10),
+        Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Text('V Rides · Today’s Inventory',
+                  style: TextStyle(
+                      fontWeight: FontWeight.w800, fontSize: 18, letterSpacing: 0.2)),
+              Text('the treasure hunt — first to the deal wins',
+                  style: TextStyle(fontSize: 11, color: Colors.white.withValues(alpha: 0.4))),
+            ]),
+        const Spacer(),
+        if (s != null) ...[
+          _miniStat('${s.targets}', 'targets', _gold),
+          _miniStat('${s.active}', 'for sale', Colors.white),
+          _miniStat('${s.images}', 'photos', _bronze),
+        ],
+        IconButton(onPressed: _refresh, icon: const Icon(Icons.refresh), color: Colors.white70),
+        Container(
+          width: 8,
+          height: 8,
+          margin: const EdgeInsets.only(left: 2),
+          decoration: const BoxDecoration(color: Colors.greenAccent, shape: BoxShape.circle),
+        ),
+      ]),
+    );
+  }
+
+  Widget _miniStat(String v, String l, Color c) => Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 10),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Text(v, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 18, color: c)),
+          Text(l, style: TextStyle(fontSize: 10, color: Colors.white.withValues(alpha: 0.45))),
+        ]),
+      );
+
+  Widget _controls() {
+    // Wrap (not Row): on a narrow window the controls flow onto a second line instead of the
+    // right-hand items (the sort control) being clipped off-screen.
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 6),
+      child: Wrap(
+        spacing: 10,
+        runSpacing: 8,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          SegmentedButton<int>(
+            style: ButtonStyle(
+              backgroundColor: WidgetStateProperty.resolveWith((st) =>
+                  st.contains(WidgetState.selected) ? _gold.withValues(alpha: 0.18) : _card),
+            ),
+            segments: const [
+              ButtonSegment(value: 0, label: Text('For Sale'), icon: Icon(Icons.sell, size: 16)),
+              ButtonSegment(value: 1, label: Text('Sold'), icon: Icon(Icons.gavel, size: 16)),
+            ],
+            selected: {_tab},
+            onSelectionChanged: (s) {
+              setState(() => _tab = s.first);
+              _refresh();
+            },
+          ),
+          FilterChip(
+            selected: _targetsOnly,
+            label: Text(_targetsOnly ? 'Collectables only' : 'Showing all'),
+            avatar: Icon(Icons.local_fire_department,
+                size: 16, color: _targetsOnly ? _gold : Colors.white54),
+            selectedColor: _gold.withValues(alpha: 0.22),
+            checkmarkColor: _gold,
+            onSelected: (v) {
+              setState(() => _targetsOnly = v);
+              _refresh();
+            },
+          ),
+          _sortButton(),
+          Text('${_items.length} cars',
+              style: TextStyle(color: Colors.white.withValues(alpha: 0.5), fontSize: 12)),
+        ],
+      ),
+    );
+  }
+
+  Widget _sortButton() => PopupMenuButton<String>(
+        initialValue: _sort,
+        tooltip: 'Sort listings',
+        color: _card,
+        onSelected: (v) {
+          setState(() => _sort = v);
+          _refresh();
+        },
+        itemBuilder: (_) => [
+          for (final e in _sortLabels.entries)
+            PopupMenuItem(value: e.key, child: Text(e.value)),
+        ],
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          decoration: BoxDecoration(
+            color: _card,
+            borderRadius: BorderRadius.circular(20),
+            border: Border.all(color: _gold.withValues(alpha: 0.45)),
+          ),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.swap_vert, size: 16, color: _gold),
+            const SizedBox(width: 6),
+            Text(_sortLabels[_sort]!,
+                style: const TextStyle(
+                    color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600)),
+            const Icon(Icons.arrow_drop_down, size: 18, color: Colors.white70),
+          ]),
+        ),
+      );
+
+  Widget _grid() {
+    return GridView.builder(
+      padding: const EdgeInsets.fromLTRB(12, 4, 12, 16),
+      gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
+        maxCrossAxisExtent: 300,
+        mainAxisExtent: 312,
+        crossAxisSpacing: 12,
+        mainAxisSpacing: 12,
+      ),
+      itemCount: _items.length,
+      itemBuilder: (ctx, i) => InventoryTile(listing: _items[i], api: _api, sold: _tab == 1),
+    );
+  }
+
+  Widget _emptyView() {
+    final sold = _tab == 1;
+    return ListView(children: [
+      const SizedBox(height: 100),
+      Icon(sold ? Icons.gavel : Icons.directions_car_filled,
+          size: 56, color: Colors.white.withValues(alpha: 0.25)),
+      const SizedBox(height: 12),
+      Center(
+        child: Text(
+          sold
+              ? 'No sold comps yet'
+              : (_targetsOnly ? 'No collectables in inventory yet' : 'No inventory yet'),
+          style: TextStyle(color: Colors.white.withValues(alpha: 0.55), fontSize: 16),
+        ),
+      ),
+      const SizedBox(height: 6),
+      Center(
+        child: Text(
+          sold
+              ? 'Sold comps populate from disappearance tracking + BaT/eBay (P4)'
+              : 'Run the collector:  python run_portland.py --store mongo',
+          textAlign: TextAlign.center,
+          style: TextStyle(color: Colors.white.withValues(alpha: 0.35), fontSize: 12),
+        ),
+      ),
+    ]);
+  }
+}
+
+class InventoryTile extends StatelessWidget {
+  final Listing listing;
+  final ApiClient api;
+  final bool sold;
+  const InventoryTile(
+      {super.key, required this.listing, required this.api, this.sold = false});
+
+  bool get _isTarget => listing.match.isTarget;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = listing;
+    return InkWell(
+      borderRadius: BorderRadius.circular(14),
+      onTap: l.url == null
+          ? null
+          : () => launchUrl(Uri.parse(l.url!), mode: LaunchMode.externalApplication),
+      child: Container(
+        decoration: BoxDecoration(
+          color: _card,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(
+              color: _isTarget ? _gold.withValues(alpha: 0.65) : Colors.white10,
+              width: _isTarget ? 1.4 : 1),
+          boxShadow: _isTarget
+              ? [BoxShadow(color: _gold.withValues(alpha: 0.18), blurRadius: 14, spreadRadius: -2)]
+              : null,
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          // ---- photo (the signal is visual) ----
+          Expanded(
+            child: Stack(fit: StackFit.expand, children: [
+              if (l.imageOids.isEmpty)
+                Container(
+                    color: Colors.black26,
+                    child: const Icon(Icons.no_photography, color: Colors.white24, size: 40))
+              else
+                Image.network(api.imageUrl(l.imageOids.first),
+                    fit: BoxFit.cover,
+                    loadingBuilder: (c, w, p) => p == null
+                        ? w
+                        : Container(
+                            color: Colors.black26,
+                            child: const Center(
+                                child: SizedBox(
+                                    width: 22,
+                                    height: 22,
+                                    child: CircularProgressIndicator(strokeWidth: 2, color: _bronze)))),
+                    errorBuilder: (_, __, ___) => Container(
+                        color: Colors.black26,
+                        child: const Icon(Icons.broken_image, color: Colors.white24))),
+              Positioned(
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  child: Container(
+                    height: 46,
+                    decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                            colors: [Colors.black.withValues(alpha: 0.55), Colors.transparent])),
+                  )),
+              Positioned(top: 8, left: 8, child: _badge(l.source ?? 'src', bg: Colors.black54)),
+              if (_isTarget)
+                Positioned(
+                    top: 8,
+                    right: 8,
+                    child: _badge(
+                        '🔥 ${l.match.model ?? "HOT ROD"}${l.match.tier != null ? " · ${l.match.tier!.toUpperCase()}" : ""}',
+                        bg: _gold,
+                        fg: Colors.black)),
+              Positioned(
+                  bottom: 0,
+                  left: 0,
+                  right: 0,
+                  child: Container(
+                    height: 64,
+                    decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                            begin: Alignment.bottomCenter,
+                            end: Alignment.topCenter,
+                            colors: [Colors.black.withValues(alpha: 0.8), Colors.transparent])),
+                  )),
+              Positioned(
+                  bottom: 8,
+                  left: 10,
+                  child: Text(
+                    l.price != null ? '\$${_money(l.price!)}' : '—',
+                    style: const TextStyle(
+                        color: _gold,
+                        fontWeight: FontWeight.w900,
+                        fontSize: 22,
+                        shadows: [Shadow(color: Colors.black, blurRadius: 6)]),
+                  )),
+              Positioned(bottom: 10, right: 10, child: _scorePill()),
+            ]),
+          ),
+          // ---- caption ----
+          Padding(
+            padding: const EdgeInsets.fromLTRB(10, 8, 10, 10),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(l.title ?? '(no title)',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13)),
+              const SizedBox(height: 4),
+              Row(children: [
+                if (l.year != null) ...[
+                  Text('${l.year}',
+                      style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 11)),
+                  const SizedBox(width: 8),
+                ],
+                Icon(Icons.place, size: 11, color: Colors.white.withValues(alpha: 0.35)),
+                const SizedBox(width: 2),
+                Expanded(
+                    child: Text(l.location,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(color: Colors.white.withValues(alpha: 0.45), fontSize: 11))),
+                Icon(Icons.open_in_new, size: 12, color: Colors.white.withValues(alpha: 0.3)),
+              ]),
+              if (l.match.dealSignals.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Wrap(spacing: 4, runSpacing: 4, children: [
+                  for (final d in l.match.dealSignals.take(2))
+                    _badge(d, bg: Colors.redAccent.withValues(alpha: 0.85), small: true),
+                ]),
+              ],
+            ]),
+          ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _scorePill() {
+    final s = listing.match.score;
+    final c = s >= 70 ? _gold : (s >= 40 ? _bronze : Colors.white38);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+      decoration: BoxDecoration(
+          color: Colors.black.withValues(alpha: 0.6),
+          borderRadius: BorderRadius.circular(8),
+          border: Border.all(color: c.withValues(alpha: 0.7))),
+      child: Text('$s', style: TextStyle(color: c, fontWeight: FontWeight.w800, fontSize: 12)),
+    );
+  }
+
+  Widget _badge(String t,
+          {Color bg = Colors.black54, Color fg = Colors.white, bool small = false}) =>
+      Container(
+        padding: EdgeInsets.symmetric(horizontal: small ? 6 : 8, vertical: small ? 2 : 4),
+        decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(7)),
+        child: Text(t,
+            style: TextStyle(color: fg, fontSize: small ? 10 : 11, fontWeight: FontWeight.w700)),
+      );
+
+  static String _money(int n) {
+    final s = n.toString();
+    final b = StringBuffer();
+    for (int i = 0; i < s.length; i++) {
+      if (i > 0 && (s.length - i) % 3 == 0) b.write(',');
+      b.write(s[i]);
+    }
+    return b.toString();
+  }
+}
+
+class _ErrorView extends StatelessWidget {
+  final String error, baseUrl;
+  final VoidCallback onRetry;
+  const _ErrorView({required this.error, required this.baseUrl, required this.onRetry});
+  @override
+  Widget build(BuildContext context) {
+    return ListView(children: [
+      const SizedBox(height: 110),
+      const Icon(Icons.cloud_off, size: 56, color: Colors.white24),
+      const SizedBox(height: 12),
+      Center(child: Text('Cannot reach API at $baseUrl', style: const TextStyle(color: Colors.white70))),
+      const SizedBox(height: 6),
+      Center(child: Text(error, style: TextStyle(color: Colors.white.withValues(alpha: 0.4), fontSize: 12))),
+      const SizedBox(height: 16),
+      Center(child: FilledButton(onPressed: onRetry, child: const Text('Retry'))),
+    ]);
+  }
+}

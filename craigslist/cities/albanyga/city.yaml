@@ -1,0 +1,5 @@
+# Albany, GA — Craigslist Georgia. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: albanyga
+region: us
+state: GA
+cadence_hours: 12

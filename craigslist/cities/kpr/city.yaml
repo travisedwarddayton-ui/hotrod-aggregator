@@ -1,0 +1,5 @@
+# kennewick-pasco-richland, WA — Craigslist Washington. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: kpr
+region: west_coast
+state: WA
+cadence_hours: 12

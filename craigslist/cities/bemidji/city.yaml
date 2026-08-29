@@ -1,0 +1,5 @@
+# bemidji — Craigslist Minnesota. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bemidji
+region: us
+state: MN
+cadence_hours: 12

@@ -1,0 +1,5 @@
+# austin — Craigslist Texas. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: austin
+region: us
+state: TX
+cadence_hours: 12

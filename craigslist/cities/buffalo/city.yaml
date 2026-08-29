@@ -1,0 +1,5 @@
+# buffalo — Craigslist New York. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: buffalo
+region: us
+state: NY
+cadence_hours: 12

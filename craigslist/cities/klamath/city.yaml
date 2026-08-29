@@ -1,0 +1,5 @@
+# klamath falls, OR — Craigslist Oregon. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: klamath
+region: west_coast
+state: OR
+cadence_hours: 12

@@ -1,0 +1,37 @@
+# Hotrod Aggregator — backend topology.
+# P1 ships the collector + Mongo. perception (GPU) and api (FastAPI) are declared as the real
+# services they will become; their images/build contexts land in P2/P4/P5. Nothing here is fake —
+# services not yet implemented are commented with the phase that delivers them.
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    ports:
+      - "27017:27017"
+
+  collector:
+    build: { context: ., dockerfile: docker/collector.Dockerfile }   # P2: Dockerfile
+    depends_on: [mongo]
+    environment:
+      - STORE=mongo                      # P2: switch LocalStore → MongoStore
+      - MONGO_URI=mongodb://mongo:27017
+    volumes:
+      - ./:/app
+    # one collector instance per source/city is scheduled by the spine; scale horizontally:
+    # command: python run_portland.py --source craigslist --city portland
+
+  # perception:                          # P4 — the 4090 microservice (embed/text, embed/image, vlm/extract)
+  #   build: { context: ./perception }
+  #   deploy: { resources: { reservations: { devices: [{ capabilities: [gpu] }] } } }
+  #   # single-flight GPU lock + model-aware batched queue drain (one swap per drain)
+
+  # api:                                 # P5 — FastAPI seam for the Flutter client (mobile + desktop)
+  #   build: { context: ./api }
+  #   depends_on: [mongo]
+  #   ports: ["8000:8000"]
+
+volumes:
+  mongo_data:

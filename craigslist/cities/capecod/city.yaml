@@ -1,0 +1,5 @@
+# capecod — Craigslist Massachusetts. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: capecod
+region: us
+state: MA
+cadence_hours: 12

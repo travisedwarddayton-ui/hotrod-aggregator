@@ -1,0 +1,5 @@
+# Abilene, TX — Craigslist Texas. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: abilene
+region: us
+state: TX
+cadence_hours: 12

@@ -1,0 +1,5 @@
+# brainerd — Craigslist Minnesota. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: brainerd
+region: us
+state: MN
+cadence_hours: 12

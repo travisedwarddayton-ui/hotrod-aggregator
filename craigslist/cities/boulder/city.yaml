@@ -1,0 +1,5 @@
+# boulder — Craigslist Colorado. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: boulder
+region: us
+state: CO
+cadence_hours: 12

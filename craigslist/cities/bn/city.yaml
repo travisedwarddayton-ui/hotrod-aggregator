@@ -1,0 +1,5 @@
+# bn — Craigslist Illinois. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bn
+region: us
+state: IL
+cadence_hours: 12

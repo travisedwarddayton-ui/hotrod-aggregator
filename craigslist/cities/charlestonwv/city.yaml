@@ -1,0 +1,5 @@
+# charlestonwv — Craigslist West Virginia. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: charlestonwv
+region: us
+state: WV
+cadence_hours: 12

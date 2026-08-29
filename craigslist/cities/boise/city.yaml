@@ -1,0 +1,5 @@
+# boise — Craigslist Idaho. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: boise
+region: us
+state: ID
+cadence_hours: 12

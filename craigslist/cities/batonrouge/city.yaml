@@ -1,0 +1,5 @@
+# batonrouge — Craigslist Louisiana. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: batonrouge
+region: us
+state: LA
+cadence_hours: 12

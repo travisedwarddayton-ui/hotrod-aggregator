@@ -1,0 +1,5 @@
+# Albany, NY — Craigslist New York. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: albany
+region: us
+state: NY
+cadence_hours: 12

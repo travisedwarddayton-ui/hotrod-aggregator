@@ -1,0 +1,5 @@
+# moses lake, WA — Craigslist Washington. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: moseslake
+region: west_coast
+state: WA
+cadence_hours: 12

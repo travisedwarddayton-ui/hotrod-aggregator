@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+data/store/
+data/queue/
+data/vpn_profiles/
+data/vpn_state.json
+flutter_client/build/
+flutter_client/.dart_tool/
+*.log
+.git/

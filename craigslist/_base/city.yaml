@@ -1,0 +1,25 @@
+# Craigslist defaults inherited by every CL city. Override per-city in cities/<city>/city.yaml.
+categories: [cto]        # cars+trucks by OWNER (dealers have no meat on the bone — Benny)
+has_image: true
+min_price: 2000          # filter obvious junk/parts posts; tune per city
+max_price: null
+query: null              # broad category browse; criteria-matching happens in the intelligence phase
+
+# pagination / politeness
+page_size: 120           # Craigslist returns ~120 results/page; offsets step by this
+max_pages: 5             # safety cap per run; raise once anti-block (VPN/OpenClaw) is proven
+empty_page_threshold: 1  # consecutive empty/dup pages → stop paginating
+transport_tier: http     # start deterministic; escalate to openclaw_transport when BLOCKED
+
+# Benny's buy-side criteria (used by the semantic/deal-score layer later, not by P1 collection)
+criteria_keywords:
+  - restomod
+  - resto mod
+  - LS swap
+  - LT4
+  - pro touring
+  - numbers matching
+  - barn find
+  - project
+  - good bones
+  - coilover

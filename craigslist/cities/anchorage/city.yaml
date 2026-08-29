@@ -1,0 +1,5 @@
+# anchorage — Craigslist Alaska. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: anchorage
+region: us
+state: AK
+cadence_hours: 12

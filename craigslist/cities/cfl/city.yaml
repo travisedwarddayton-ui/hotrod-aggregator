@@ -1,0 +1,5 @@
+# cfl — Craigslist Florida. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: cfl
+region: us
+state: FL
+cadence_hours: 12

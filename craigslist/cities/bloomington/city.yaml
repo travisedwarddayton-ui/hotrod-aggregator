@@ -1,0 +1,5 @@
+# bloomington — Craigslist Indiana. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bloomington
+region: us
+state: IN
+cadence_hours: 12

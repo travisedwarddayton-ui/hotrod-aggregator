@@ -1,0 +1,5 @@
+# annapolis — Craigslist Maryland. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: annapolis
+region: us
+state: MD
+cadence_hours: 12

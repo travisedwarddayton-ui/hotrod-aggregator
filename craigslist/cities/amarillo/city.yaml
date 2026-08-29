@@ -1,0 +1,5 @@
+# amarillo — Craigslist Texas. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: amarillo
+region: us
+state: TX
+cadence_hours: 12

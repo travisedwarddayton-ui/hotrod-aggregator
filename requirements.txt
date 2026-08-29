@@ -1,0 +1,15 @@
+# P1 spine
+langgraph>=0.2
+langchain-core
+pydantic>=2
+httpx
+beautifulsoup4
+lxml
+pyyaml
+
+# P2 (production store) — install when wiring MongoStore
+# pymongo
+
+# P4 (perception / index) — install on the GPU service
+# lancedb
+# transformers / vllm / open_clip_torch   (model serving — pinned in perception/ later)

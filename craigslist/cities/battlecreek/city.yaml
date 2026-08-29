@@ -1,0 +1,5 @@
+# battlecreek — Craigslist Michigan. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: battlecreek
+region: us
+state: MI
+cadence_hours: 12

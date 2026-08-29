@@ -1,0 +1,7 @@
+# Portland, OR — first city. Thin config; inherits craigslist/_base/city.yaml unchanged.
+# Portland is a Craigslist *restricted* metro: for-sale posts expire after 7 DAYS (not 30),
+# so cadence must be sub-daily or we lose listings + price-drop resolution.
+subdomain: portland
+cadence_hours: 8
+expiry_days: 7
+# No overrides.py needed — Portland uses the shared engine as-is.

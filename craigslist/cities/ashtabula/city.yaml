@@ -1,0 +1,5 @@
+# ashtabula — Craigslist Ohio. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: ashtabula
+region: us
+state: OH
+cadence_hours: 12

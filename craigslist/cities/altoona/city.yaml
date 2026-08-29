@@ -1,0 +1,5 @@
+# altoona — Craigslist Pennsylvania. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: altoona
+region: us
+state: PA
+cadence_hours: 12

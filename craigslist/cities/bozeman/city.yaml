@@ -1,0 +1,5 @@
+# bozeman — Craigslist Montana. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: bozeman
+region: us
+state: MT
+cadence_hours: 12

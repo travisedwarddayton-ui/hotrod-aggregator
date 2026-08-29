@@ -1,0 +1,5 @@
+# appleton — Craigslist Wisconsin. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: appleton
+region: us
+state: WI
+cadence_hours: 12

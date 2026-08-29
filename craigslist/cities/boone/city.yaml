@@ -1,0 +1,5 @@
+# boone — Craigslist North Carolina. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: boone
+region: us
+state: NC
+cadence_hours: 12

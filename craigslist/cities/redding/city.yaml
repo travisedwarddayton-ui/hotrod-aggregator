@@ -1,0 +1,5 @@
+# redding, CA — Craigslist California. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: redding
+region: west_coast
+state: CA
+cadence_hours: 12

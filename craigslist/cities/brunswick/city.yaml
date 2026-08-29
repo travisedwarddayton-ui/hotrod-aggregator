@@ -1,0 +1,5 @@
+# brunswick — Craigslist Georgia. City-as-data: inherits craigslist/_base/city.yaml unchanged.
+subdomain: brunswick
+region: us
+state: GA
+cadence_hours: 12
